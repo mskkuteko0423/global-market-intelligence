@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:59:33.716230+00:00",
+  "updated": "2026-12-03T22:54:07.446196+00:00",
   "sources": [
     {
       "name": "Goldman Sachs",
@@ -68,13 +68,402 @@
       "firm": "Fidelity",
       "title": "2027 economic and market outlook - Fidelity Investments",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "published": "2026-12-02",
+      "published": "2026-12-03",
       "description": "2027 economic and market outlook Fidelity Investments",
       "topic": "ãã®ä»",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
       "title_ja": "2027 年の経済と市場の見通し - Fidelity Investments",
       "description_ja": "2027 年の経済と市場の見通し Fidelity Investments"
+    },
+    {
+      "id": "7c7025f59aef00ea74cc",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Market Outlook | 2027 - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONC1XNmJ3REROTE1BMjhDSi1NNTV1cVRYdF92SHJMd0MyREJnUmZCaWFOMUM3WkRaT0VubS1qZm4zazV2ZVBod1BLdDVoZWU4Q1RQTk5Va2ZyaTZ6N2VBcEpQVExPT1A3U0hZZUItck9KNVUzaHhwXzZsamh5enFUS2x2Qzk4anBXRjdBQUlMZEc2ellOa01OcUFqR2YzYndJV1lvXzljcE40MHFSMGYySnF0WUtUdlhic2hUVG13?oc=5",
+      "published": "2026-12-03",
+      "description": "Market Outlook | 2027 J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "市場展望 | 2027年 - JPモルガン",
+      "description_ja": "市場展望 | 2027年 JPモルガン"
+    },
+    {
+      "id": "080c053fbe6f39f60097",
+      "firm": "BlackRock",
+      "title": "The new rules of diversification: IAP podcast - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnFkOTBoLWR5WGMySDFWNFk2MWVwMUczNk5JeEdLZTd2WVR3emRhZkgtU0dZTWFzUk5rbnkzSll5bDZPQmtyekg0a3dmX3l2R3RwOXdlOU1xU1E4a0NsT2dtZ2dFUFYxTUlPZ2dnbGxuMlF3NGxzb3h3ck9EMHB6SW1fd0ZncFRHZ3FzeGswWkRnMXFuRGdQTUlVZG5FdHB0VGlhZGF1UkZCQkU4VVpxQk1ocnM5cDhsd0lJR0VGRQ?oc=5",
+      "published": "2026-12-03",
+      "description": "The new rules of diversification: IAP podcast BlackRock",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "多様化の新しいルール: IAP ポッドキャスト - BlackRock",
+      "description_ja": "多様化の新しいルール: IAP ポッドキャスト BlackRock"
+    },
+    {
+      "id": "d24befa64434aa4e0ce4",
+      "firm": "Goldman Sachs",
+      "title": "Goldman Sachs Completes Acquisition of NEOS Investments - Goldman Sachs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2JmbWh2WTJPS0k3UXV0UGFRWFpkcmFUQy0xa29vTG8ybnczTmd6UUh6Yk1pYW90V2V3MkdxdVYxSWdxM2tzdlVIQnBFOUhKVFNrNDNhNm9temcwR0pmRGFxYnZzVXU3ZVI2ZDA2bGpiWHIzajI3VTNqSFIyWkc1MVdRbFNmMmQ5X1RFZUlrNTV4eDZBTm1PMTJZcTZ5LUtKeWtnOUVRWVpTQzZNS3NVQXRHX04?oc=5",
+      "published": "2026-12-03",
+      "description": "Goldman Sachs Completes Acquisition of NEOS Investments Goldman Sachs",
+      "topic": "ã³ã¢ãã£ãã£",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "ゴールドマン・サックス、NEOS Investmentsの買収を完了 - Goldman Sachs",
+      "description_ja": "ゴールドマン・サックス、NEOS Investmentsの買収を完了 Goldman Sachs"
+    },
+    {
+      "id": "ea3f1f178538dadbc134",
+      "firm": "Goldman Sachs",
+      "title": "Why Indian Stocks May Help Diversify Global Portfolios in 2027 - Goldman Sachs",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclFiSFRyOUJfVDZ6TnJXSl83VUJGcmZCWkM4TmszNFlMcDFrRWJ6aEpKU05UdWtOQlEzcnZ2eTFOa1V0MUVpd3VSZ1RXQm9qV1MtelpuSXRPNEVvLWJtS3lYT19LV0s1N3JRZ21Gc2NZeGhzTzBMSzMzd0xQRXB5Z2dmaGVpeXhOT0VMXzEtLS1CQnZuckw4SXk4dnB2OFRpY0Q3OHNDSGoxWmo4WHc?oc=5",
+      "published": "2026-12-03",
+      "description": "Why Indian Stocks May Help Diversify Global Portfolios in 2027 Goldman Sachs",
+      "topic": "æ ªå¼",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "インド株が2027年に世界のポートフォリオの多様化に役立つ理由 - ゴールドマン・サックス",
+      "description_ja": "2027年にインド株が世界のポートフォリオの多様化に役立つ理由 ゴールドマン・サックス"
+    },
+    {
+      "id": "3e53d839ecf73cd80eb1",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Why emerging market local currency debt belongs in a core bond allocation - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVY0NjZmX0pVTlJnX2hXRGFrYWRkN1V0dDRZb2xQWVNkOFJGR0ZlcWJVMEtUZHFrdlNlQkoyaWVqWmNPTTRmMHB0ejUzdkRmOHktblFkb3gzZk9sLXVWb2JRNS1MOUdzYTdnQjYtdERodUYyVVl1ZFhLc2JlQ3Q3N2VqMmV4Szl6WERhSnVUUUNtdTVRenE3OWNxLU84dERHSzN5bm94SDlZN1RyVEZBejR2MVM4Y2hUX3FDNjFpOA?oc=5",
+      "published": "2026-12-03",
+      "description": "Why emerging market local currency debt belongs in a core bond allocation J.P. Morgan",
+      "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "新興国の現地通貨建て債券がコア債券配分に含まれる理由 - JPモルガン",
+      "description_ja": "新興国市場の現地通貨建て債券がコア債券配分に含まれる理由 JPモルガン"
+    },
+    {
+      "id": "1be71c15c6c701dca772",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Olivia deStefano - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcUU3cWJPU3NjTkYxZGlwc1NFd3J5b3NOaHF2TktIazF6cUZFT3ItWm9xWVdSS1A0b2NEUzhqdkQwVTRManFMbjJURGZxY3k4bWJseDFpSzd1a3BrRmFEeU9XWDhONHNzeDh5Y3NVTkhPTlp6OUZUZ3FKZkw2QQ?oc=5",
+      "published": "2026-12-03",
+      "description": "Olivia deStefano J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "オリヴィア・デステファノ - JPモルガン",
+      "description_ja": "オリビア・デステファノ JP モルガン"
+    },
+    {
+      "id": "7778e1b01f16b620ac78",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "How risky is AI circular financing? - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSEJ6VW5YNlAzWGQySVFXck9WNEhfd0l3b0Q1VktIT3ExRGtDQ1R1SUcySTJTWDZNbWcwanh5bG5GUUVXVU4xM0V6Zy1URllXdlBacVdUMlhyRVhyR3NCcS1DU0dtMzJmWk12bGpmQ0tvczY2cEUwczRpdWl1UnJ2YVYtaWlacWFYeTBWZmc3a0ZkeUc3Vl9xellycWlNOE5mOHZlVGZJWjZhYWRYWXV0azdoNW50ZHdpYWJjczN1OU9DcFdpdm9uSS1uMTRVeG1nVkpabGtKWmgtaDJEeTR6d2FHSHYtYzQ?oc=5",
+      "published": "2026-12-03",
+      "description": "How risky is AI circular financing? J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "AI 循環型融資はどのくらいリスクがありますか? - JPモルガン",
+      "description_ja": "AI 循環型融資はどのくらいリスクがありますか? JPモルガン",
+      "excerpt_status": "å¬å¼è¨äºURLæªç¢ºèª"
+    },
+    {
+      "id": "92beb0184808ee88c567",
+      "firm": "UBS",
+      "title": "Global real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYnJvUGlhNkVDalF6aVBzYWFxWFF5Y2hxeG80UldaakIxWWFMTDIyN1hQbEhNcF9Ic3kzOGdKQlQ0QVJZUndRSHhrV2p5aE9jdGVrTWxzc0ZMQzZELVJMSTYyTzJhamxOeHhmZWZZd19QT2NsTlNKd0VWcXdmbG8tVHJNRS1aS2UtSzJRSUR6RWxUQ25vbDU0Sl9GNlhtSUdBU2pGWVJpRWtWVjhrUEV4Z2lkZi1saUM3dEt4dnZUbUpUSVluODVDNy1YVUhmS2FSMFlkek54RzVuQmpfbGxweThyLXZTOEc2T1Vha25SZ3I1ZnUxTnJYcHpMYjZRSEE?oc=5",
+      "published": "2026-12-03",
+      "description": "Global real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "世界の不動産見通し – 2026 年 12 月版 - UBS",
+      "description_ja": "世界の不動産見通し – 2026 年 12 月版 UBS"
+    },
+    {
+      "id": "938d4da942bd86513b21",
+      "firm": "UBS",
+      "title": "Switzerland real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSnpLcVlmM3ozZlkyd2hCN2RLTzRqTFgta3VTWkl6MmxzOGlqV1RuNHR4TEhsWllNY0lOM3BGaTZBTHZrRmpaX3hNOGR5ZzEzQ1N0cDlRRDR6Y2dheWJrdWM4cUV4T3ViOFdBbVp1N3pNemdiMUFKN05POWlHaGdXc0wwSnFaRGVQdkNhdkZmei1wVy1acjA0STRrVlMyUEsxZE1xcEVJZ3pTY2VVdWNWU3dOZTJWbmhtZ05KY0ZGckZpTlVzNl9FbVQtaWpCa1hPbjRROThIZkdFMUQ5b2NrNEZJWGRQYjhyRVQ4andIak9GVC1JajlyRDFwc0YzNllKaWxhS0tPMXc?oc=5",
+      "published": "2026-12-03",
+      "description": "Switzerland real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "スイスの不動産見通し – 2026年12月版 - UBS",
+      "description_ja": "スイスの不動産見通し – 2026 年 12 月版 UBS"
+    },
+    {
+      "id": "dd1fa9ed584dfef5a892",
+      "firm": "UBS",
+      "title": "Daily: Washington AI hearings may test the limits of decoupling - UBS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHlCQmozMTBvWnA4YW5ZNEhPeHRWUW8tTGdMa0daRnZub19HMU12ZXJ5b2VjR3M2MzBqRGxibHFRREw5RXJkU1ZLeTJhOTVqMGxITkVWem9ia3dSa1RoX2VnLVlHTW81QXQ3a2cwR195UlJHamJQX250bkdsRExKQWNqNFAweGh6V19sTEpocWhLM280bER6SjkzUjk0YmExQnlsVzJfUm51N0h5N3E0dE5qTVM0NkJvUTV5N2YzQQ?oc=5",
+      "published": "2026-12-03",
+      "description": "Daily: Washington AI hearings may test the limits of decoupling UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "毎日：ワシントンのAI公聴会はデカップリングの限界を試す可能性がある - UBS",
+      "description_ja": "毎日：ワシントンAI公聴会はUBSデカップリングの限界を試す可能性がある",
+      "excerpt_status": "å¬å¼è¨äºURLæªç¢ºèª"
+    },
+    {
+      "id": "225a8d55e9e9bd1aeca3",
+      "firm": "UBS",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd0hwQi1aa0NNc0RGbHhwMl8zZ3ZKd3FXQ2lPYnh4SUdqTmlkaUl3UXh1dEtVTTRReUZtY19kUHFmR19GdlpGRDNSa3gtRUI2RTVhZTZCWmlUMmJTLWVxeENBY1RwUlhVMG5EQlI4UV9hVzJfUW5zSWI1NGN0QVplbWppeXJBRFhpTUFFZWlGYlJCZHEwUDZ4ZWZfVHY4WkN3NTVETWY4SUY2cXd6Y21uLWVOb3NaM2NQbUJsajFnbnZNMDJ1RjB6R0R6MkxVTVIxaVpsVkN4NENnb2h4OUNxOHRXSnJDTlFla2Mwc2dxWHVyd2pFcHJmZHlYRXlqYzROZUhHTg?oc=5",
+      "published": "2026-12-03",
+      "description": "US real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "米国不動産見通し – 2026 年 12 月版 - UBS",
+      "description_ja": "米国不動産見通し – 2026 年 12 月版 UBS"
+    },
+    {
+      "id": "7a1f5500f7b625449879",
+      "firm": "UBS",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVXFRaklaQUhnUUNIdVpvc0RBalNSZm5Ea19hSXl2MHU2cG5HdHBseUhNYU9WRnBYWlNwUkZjZU0yV05lQ3lxa251SXZvY0hoRXJhUUFpbTVGVTlzcmRtTTMtWVhXUlNXS3RkM1BnZHYtc2VYcmUwNXhsR0NPT1gyazBqclllUzYxMkplWjFrclE0S3FDQ2JYd0l0SzhMRkFCeTR4dGpwUnFVbmV2NDJEbmtNVTBhRWREOTFLQWE2RGJEdHQ3Y3psNmRheFlHdzRzdzBwQnoxSkVNYjBfRDdpd0pJdlZNeVdfVll1Z3MxdFA0di1DMTBrUGxjbUhfZ3pUeHdyUQ?oc=5",
+      "published": "2026-12-03",
+      "description": "US real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "米国不動産見通し – 2026 年 12 月版 - UBS",
+      "description_ja": "米国不動産見通し – 2026 年 12 月版 UBS"
+    },
+    {
+      "id": "da618772f886ee7dccf0",
+      "firm": "UBS",
+      "title": "Real estate: The Red Thread – Alternatives - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHV6TFFUbWdRNC1sZ3FLYXBKWGJXTUxmMmFvWV93dmtBVWV5bkxjNl9BNW9BYVB4Y051TDVEU0FaR3hMVWlac1lvS0FzRk5SSHVadW91VnNjZWZMdV91OHQ5eklBZWJTRWFxVkxBS1BTMWIyN25fdUY3alhYN3MzT0l1dTlqSzZFUTRuY1pLU3RoMFllQml0M1YwUXI4b3JlMUMzaFU2YmJZbFYxUThiS3RzdHR6bmgyMVljeWJxeXpDdFJ1YV84WWVZaXo4R3djQmRtM2FCb3pHSE5EcktzRFFlM3ZhRHJSWmJIeUZHeVVVTE95WWc?oc=5",
+      "published": "2026-12-03",
+      "description": "Real estate: The Red Thread – Alternatives UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "不動産: 赤い糸 - 代替案 - UBS",
+      "description_ja": "不動産: 赤い糸 – オルタナティブ UBS"
+    },
+    {
+      "id": "424d92bd4e3b77ea77ab",
+      "firm": "UBS",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObGlNV29INXJwR2hmTU5YY0FHV2htbzZiTVdWcXdPblBuOTNEbWo5VFREMElFeXN5NUdNMmIxSjIxQ21TdGJpM1VqTW9qT3RYTVNXUnJoX0ViWXZYWEZJVGx6bmtPWmtLQU90eFpaY0hIRnh6MXdWRFMxWFE5RzNUN0N0SnBhM0M5MHFhQ0ExM0ZTeFdJWnU0ajlFQ2lfV25iSVlhUXhFNmF4OTRLN0pPOHJJcmtoZk44al9fN0o5aGhoOTVIazhjX3ZrRXp5aEs3VnZielFRSzNqdGpfTmFBdENQNVBSWVZ6cmFBWkRrZTRieUJfZmU0Z3dGYmROY0lJS3JtYw?oc=5",
+      "published": "2026-12-03",
+      "description": "US real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "米国不動産見通し – 2026 年 12 月版 - UBS",
+      "description_ja": "米国不動産見通し – 2026 年 12 月版 UBS"
+    },
+    {
+      "id": "2e5462c5cd1488d6a0be",
+      "firm": "UBS",
+      "title": "Farmland: The Red Thread – Alternatives - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLTdEUnJqZHkySGpfVjg3QmtFQzNnS1YtSHFpcDNGZUdsWU9DS1hEV29EbEZxbjNWUG9LY0xGdnJ5UVJ1S1BaNUR0N09XX3VYeXZhTGFsa1FsUVB1N1FwUGdRbjc1VW52NkpQQWprbi1YV3Q4d2hTdU1Ca2R4U29kbms1OWlyb0MtVjl6M0wtZUxNS2NaRU9VMmJOc2JtN2ZnRWNTV2g1bFUzQjlGS1FtOFZyWEdNejYzdk1rbzZkYkZiLVJIdWxNVzFqNmZ3NHJKeVJvdzczd1padWR4cG1KazJ3Z3EtYzlvdFlxekRBV1lhZTVPYUJV?oc=5",
+      "published": "2026-12-03",
+      "description": "Farmland: The Red Thread – Alternatives UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "ファームランド: 赤い糸 - オルタナティブ - UBS",
+      "description_ja": "ファームランド: 赤い糸 – オルタナティブ UBS"
+    },
+    {
+      "id": "f0bf4ed3fbc50340354b",
+      "firm": "UBS",
+      "title": "What happens when nothing is happening? - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaEppOF9wc25pRzZWVG5qbVNfUVlMYUtMRE5NdTh2MXF6bTZHNW0tZ2pUaGNDTTdiQ3JwR2xWM0lvMHJYTzhXTk80elVSeFdIdUZpNXA0YU43d18yS213OVdrUl9HZjNuRnlIdW9ZbS1FeXUzRXg2WkFyWEtYMGdQNmlfa0Q3ajdEOWg0MFBSNVo4NmdINDFIVVJTZmpoSkpCemNnQUsybHFDUmNVOWRzaGVUbXNFTjNyVDIwNWotU2xHaVNwX2d0SjYzdjR6eUhCbnVRa25ocDdlb1Y4clg1emtkRDVxSW9ETzl6NlJR?oc=5",
+      "published": "2026-12-03",
+      "description": "What happens when nothing is happening? UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "何も起こらないときは何が起こるでしょうか? - UBS",
+      "description_ja": "何も起こらないときは何が起こるでしょうか? UBS"
+    },
+    {
+      "id": "66c7a94961221fa5f062",
+      "firm": "UBS",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdFF3eWpUWXNtYVM4allvVVBGYUZKLTRvTHRuYWhwMUpmSkx0bEYyT2tFdWpMTUJZMmt0RklIUGh3elYzZ0RDaV9tallzTHloWlFrbnBGRUN3Y3lJU0pYdFg4TGhkWGFCRllQVDZGUl9IOElGUnRCX2h3OWFVTnFzZW9LcS1mQi0zaU8tYlVReWdKWkI5ZWU4Z296S1N0c2dGeHZ6WURFdzVzT0ZZQnJTN3FoYXRqeUgzUE9iMXhNWmJTc3hhTWJpM0NXYnlkUWJmY2I2Yk1PSFV6UWN5ZGhvNEwtUm5GZmJSMmhYMnB3VzRoaW84VENJU2xLaGxzNTFyeS1rZg?oc=5",
+      "published": "2026-12-03",
+      "description": "US real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "title_ja": "米国不動産見通し – 2026 年 12 月版 - UBS",
+      "description_ja": "米国不動産見通し – 2026 年 12 月版 UBS"
+    },
+    {
+      "id": "966b8d0539d5458e64d7",
+      "firm": "UBS",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTDh3eHc3aXNtZlJxWHp5bTNiTUtMbmQxMWFwcEY5Wkh3Vy1jU1Awa3VWaWxzV3ZWTVlsb2RxZDU4VHFCalRhR1FVOTJrcmJVazBkWVVzaHdZWGN2UmtzbnJ1LWRRQi14d29zd3lnMTk5RE83LWNHdWdmejc1c28yNlZVWkJzUGMzS2NVeWhnaktCeGhkSDA3b081Y1hIcXBUQU5UaHpYeWZvQkRFa0xkYnc0UTNhSDdyM2cweGRGUEVYSjFUdEM3dnF5MF92T2RVNHNoRS1Gb2pRVE5PUW03MHBETEVIQTB4aDFFVk9oOTlZQmoya0tPQ1BGb0FoNXR6aDJ4dQ?oc=5",
+      "published": "2026-12-03",
+      "description": "US real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "4091f1b2991f2eda7279",
+      "firm": "UBS",
+      "title": "Global real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ1ZiU3RHOGR4V1BLYnJUOGJDRXFRSjZYTE14aE12MExLX184U3ZnZ0o0VkRUemFxOUY1X1M2bzJqbER1NDh2SzQxeTJlWVJXX0g5R1ExaGUxMGpPMURKMmZTajdtcFd3RnQzcHdzeGRvMm9PZ0VtdEozQjZ6aXloY2hHSjJUYjFPZC0yOFlYSUhLTllPZlh0NDY2TkJBYWhvUkpwQzRON0M4cEJLanozMDJlTllnM0Y4MWFyVHU4NHNlSGRYY0c5ZS1CT3BreG5QSXJiU3R6S2RmdHlUNjRGSEdnLXV5M3BFLVptZVpGejMtSV9rcG4wVm5mNVNzTVU?oc=5",
+      "published": "2026-12-03",
+      "description": "Global real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "6c73efb9396fbf04c100",
+      "firm": "UBS",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNd0hUY18yQ3F0d2lPOVVxa0x4V3ZwbVlOZjFZRTFmQURkQm5xaU01VGU0c3d4VVNKTXNlSGw5blBBUnFHWWxOV1hHanV6ZzZzb0RnU2x2X2U4bHZqclZVNWE2WThiVU4xdGR1WlJYUUNNeDl1S09rRE1yQXM3SVhpcDFQakJ0T2lkRS13WnVKZzNVNVd6dTlLa3Q2THM4ZXBOSUFhcWh4U1ozTXFLTFJjSUdkQkZnRWg1N0NzeUZwXzBtOGlnQkw5dlRzX2ViOFFzVUtQaEtocUFBS0gzLXJoTUhvWXRweGpoVXk0b0NINGl4YzVZSzlDWjVFMlItTlBmR3gzcw?oc=5",
+      "published": "2026-12-03",
+      "description": "US real estate outlook – Edition December 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "e4ac6979ac49069c2286",
+      "firm": "UBS",
+      "title": "The Red Thread – Alts moving beyond the headwinds - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM01HQ0RDU0xaVm5BY3hVRWwzSzg0UkxMcG1vOVp0MEJEQmVqLU56XzhKRFM0WWJXbmJ3X2puQWxhY01NbERiWDhSSWdfVGZraUk4YWpfV0lObnpkZDNUQkJIU0dZeDc0eDI1N2IwTG03WlJjaVFlaGVSZXlVRldKV0NiV0hTS0RrX3hRblgzYW5EWmtYYWpGUlp3blZlekd6d3dQTGZyT0FPRkVmRHA0YUwwMzZlamlTUkVYTzgwUU53eUVwVHNwbTItWjIzZko4RDliakM3bG9IaVRBTnlF?oc=5",
+      "published": "2026-12-03",
+      "description": "The Red Thread – Alts moving beyond the headwinds UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "6f927f64c21cd3d1cdb3",
+      "firm": "UBS",
+      "title": "Farmland: The Red Thread – Alternatives - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcl8tWXBUZU4wcE9PZkZwcFh3djJXYXlsNGJxSUs1ZGZId08xdVlBdVIzdlA5Z0hKc2tjT3ZhX0wwRERfVVNXb01XWU9PZHhLN0VlMFhDeS1sdkJzTE56OWJ1MnFReXdNcTVkdUduWFN0LWdtcmFWcWVuMEZseHFhZERlQk9lZzU5SENfX3pkN0diM0t0aWNvVVFSYkVBTkFseDJVMHFfZzl3SEJTNUJnUjdrYUtsRllYMEZxVFoyb1UzNzhid0dOWUNfN1NnOXdlYmg4NFBzSDVOaE5YdDIyQ0FYVGJOb0JIVWh3c2VRM01pdw?oc=5",
+      "published": "2026-12-03",
+      "description": "Farmland: The Red Thread – Alternatives UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ec2b2b703289432905ec",
+      "firm": "UBS",
+      "title": "Farmland: The Red Thread – Alternatives - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVkprTGUxUzZxQXdxblRoNHVYU1NEUUFLNlRRX1RPTzFZRmZFNW5VOWdyNDdWOFNGQkZkZGg3aGtCQlBLNUQ2S29LZHIwZW40M1QzaERzQWhyam1YVU5EeXBZcTRDQ1JVcGpRTmxJS05TcGl0dGd2bkNRaWtUVEwtQVdDRUlXeWFkQ0R5UkQycUY1YjM0UHNIX0FaZlNwTXR0c3QtamlGYWRJTHNveWlzUnczZVRmUUV3VGJXcWxFRlpuXzFfckVuTjJDSVkzU1ZreUgtbVUwYTg2bWoxX3c0aTdRMWx5cUFDTFZVNVJuMzkzQQ?oc=5",
+      "published": "2026-12-03",
+      "description": "Farmland: The Red Thread – Alternatives UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "12e5ab13188679dc1190",
+      "firm": "UBS",
+      "title": "Hedge funds: The Red Thread – Alternatives - UBS",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWXZJc2h1RldFX0RlZFVtMFRRYnpWU1ZRdFNDMC1fNkI3eG4weGZjRzkzQ2dZaTlISUpfTk9CbWdNZXpySlZmbnpzM1BxaXJaRHVTSXRrMU9sVUtMeVNPUmJmdXFKYmNzTS1vai1lZHdiZEpTSjBlblllU2RrUEFDY2VhSWEwOWc3NHpBVnNjSW1nbkpLbkE1ei1IckloMUVOSjVoZGVUNG1XTC0wS25ubkotWkNsX3dURkhmYi1MTTZBMldTcnZZLWR0SG5iUXFYOURhdV90TWpfQnNjN1BnR09lR0c5SkxJeXdqVTNWVkFDQ0p5?oc=5",
+      "published": "2026-12-03",
+      "description": "Hedge funds: The Red Thread – Alternatives UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "38292abb831fa4befbbe",
+      "firm": "Citi",
+      "title": "Congratulations to Our New Managing Directors - Citigroup",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVlRaWXNJVjZVbUl2ZjdUUG1DSTRVMHJ5Z0hPUUFobzBZMERvTXNacDd6MU45NkRIQ1BnQTI5RHNBbTZscS0ycG9MOWlSYzlFa2o0SXV4OHFoU0xpQkpCZGt5aUZFeVRuWTNXUGxoSDItYUQxdnZBOENJOUxLUXRZOHdFNlV6eVRqVWpVcjExTTNUZ2RqYjN4b3dn?oc=5",
+      "published": "2026-12-03",
+      "description": "Congratulations to Our New Managing Directors Citigroup",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ec23e6fccbbc87a0f8b1",
+      "firm": "Fidelity",
+      "title": "LATICRETE Announces fuma-Bautec Investment in U.S. Anodizing and Powder Coating Facility - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTdlQ0N1RjAzMXNGZ1o2ZjdPUE1wa3NySEtGUllRWU1Eeno5eTFhSW5HQ0RKdUVEUF9USmdXMmRsUTN0UDFmN09HVFVNSV9hSTBGc2tQaGdtbG52bmVhems1ZkU3cWlrZXNwMWx6RUp2VjhDd21qQk5EVEo3UDV1WXkyQVZxRU5vdFE?oc=5",
+      "published": "2026-12-03",
+      "description": "LATICRETE Announces fuma-Bautec Investment in U.S. Anodizing and Powder Coating Facility Fidelity Investments",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "5d70dea10c2eccaabee2",
+      "firm": "Fidelity",
+      "title": "The START Center for Cancer Research and Astera Cancer Care Celebrate Grand Opening of Dedicated Early-Phase Cancer Clinical Trial Center in New Jersey - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWHd3TS1waVlsYy1kNXBVVFdwck5WSG45N1dDMVJNYldSM1ZmSm1XdGlXS0JOR2xhZzREUzVmWHczcVV2V3ZlWFZ1WjM2QlFmZ0RVTjgyWUU4akF0c2lLYlBiSGRNYmRSeUhjODc5cTAzZUZseU5rOEF4N3ZpV1NoelluZW1RQ2EwcWc?oc=5",
+      "published": "2026-12-03",
+      "description": "The START Center for Cancer Research and Astera Cancer Care Celebrate Grand Opening of Dedicated Early-Phase Cancer Clinical Trial Center in New Jersey Fidelity Investments",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "1a92735afe831f5195d0",
+      "firm": "Fidelity",
+      "title": "WelcomeHome Study: 81% of Older Adults are Open to Senior Living, but Many Say Not Yet - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1BTalZyZTRnbUpIT0Nsd3hrc0MyTzlTNlZWQzluUDllWjRqa0hhRV9peFc4TU1Da0g2WTlaMzFfOGFpZjF5MFhHS2dqY2h4YzNkeG9zSlRJYVhkSUFKQ0xTbXlEUmNiQ0RiMWF3T3JUWnNvaGxpbUNQYTNfX1M2a21aR250XzdBWWc?oc=5",
+      "published": "2026-12-03",
+      "description": "WelcomeHome Study: 81% of Older Adults are Open to Senior Living, but Many Say Not Yet Fidelity Investments",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "3310df814dc1b2107434",
+      "firm": "Vanguard",
+      "title": "Vanguard Names Sara Devereux as Chief Investment Officer - Vanguard Research",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTRmZGpSTWV3aUlOMnFaMEhxbVJuZU1zUGRwaGZ2bHhJX1VTLWpWV05OYWo5UUlTTURmRlM0eDNVNUd5UnlqMktaU2RpWEFFeFJYZ3VRQnpnRjdqUUxtZzhJT0VuNGk3ZThFVTFSM0ZtS0VreHVZcWFMb21IbXNOUU1QVTZCUFFYa0dCeWY2N00xVFFnNU55NzE5VXkxZzdDY3dRNnU4dkktLVdYUi1Lc0ZRNGRmUEMxVkpyOF9QdVlyWXl5aGRiOGt2TW83M0ZEV3FDSm45UWN2ODA?oc=5",
+      "published": "2026-12-03",
+      "description": "Vanguard Names Sara Devereux as Chief Investment Officer Vanguard Research",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "570682908a89c1f6418a",
+      "firm": "Vanguard",
+      "title": "Vanguard to Develop Target-Date Solution Incorporating Private Assets with Blackstone and Wellington - Vanguard Research",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNTmwzRHlCNVg2bmJiclNKbUJsRDlIc0tWVm5FdlJwS3lNMmlDQ04yUDctQk9pNmRuTnUwLVNCVnltRGhtYS1QLU5fTTVFT1BLZWZuRTlfelV3RElURkhBbkluM2hWY1VRdlFySkFJTWtyWTJUYWRIaHVpeFkxTFQwUHBmcVJ1dE9idVNDcjBBQU5yVnNXU05Yb0xfTDlnQThrQjVkeVBtY2lER2hDV1YxaWVrbC0yRDIwX1F0ZExqcXZSXzZoY2RuUUhza0VIOEtjMXZMSXhBUGdFWXJUWkFvRFZpdHVwR0I0LV84bDJ5cDFlVHd3ZXFtQlVxRHNOMXlFbnFnUkdwcW1WWWlqTjM0SU10aWxISTFicXNFWkVwT091NmpQT003ZjMtbHg3U1RLNXJBRXBB?oc=5",
+      "published": "2026-12-03",
+      "description": "Vanguard to Develop Target-Date Solution Incorporating Private Assets with Blackstone and Wellington Vanguard Research",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "f9432fe739b571db6c8c",
+      "firm": "Schroders",
+      "title": "Adviser Survey 2026: Volatility, AI and the Advice Gap - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWVCcUFYT0tZbmlGRW5vQ09VSUpBc0JrWjEtY3BpYzk2U3FrZm1hQWRMUHAwQi1sYThFVE5qdmEwT2VOVjFFSEFkekxaUERCeHlZRlpnOG8wTnBIZHhJVncyd0xWSHhaMWNnaC1iRTJLX1FIRzJwYmpyaW5aX3hvR21LdXNEUkhTTXh5UGc1UlpoeDhpMDFpbVVmVGM5OUh4cnBmbHN4bV9DbWNFNk1mZnJ6V3ViY0pMMGE2LTZJZmNXYzlScXlzb3ZqYVpickQ0UkE?oc=5",
+      "published": "2026-12-03",
+      "description": "Adviser Survey 2026: Volatility, AI and the Advice Gap Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "excerpt_status": "å¬å¼è¨äºURLæªç¢ºèª"
+    },
+    {
+      "id": "9f58a92c965e96ca3ed0",
+      "firm": "BNP Paribas",
+      "title": "Investment Strategy Focus December 2026 - BNP Paribas Wealth Management",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzFrU0FDanVMRmJjZlVPdE1EV1BxU3ZoUnEybE1TNlhRMkxUdG1CQWpIN1g3eXExNmR1NVBsSllOaGhqN01aNjgwd1dzQzJ6TTVJU0VSMVlBR28xenpnOUdqR1VEdF9EZ3Z4OHZnWklWX21OaDlEbHNXUGtXem56UjZjUVlrZThLSTdNbTZ1a2VrbXBxclp5LWczcGp0WHVXN1FzcmFCT3lnelRU?oc=5",
+      "published": "2026-12-03",
+      "description": "Investment Strategy Focus December 2026 BNP Paribas Wealth Management",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
       "id": "b1cfddf4c1bc796402bc",
@@ -364,7 +753,7 @@
       "firm": "J.P. Morgan Asset Management",
       "title": "Daily Guide - J.P. Morgan",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmd6UGt1TXBwMFhSTjBQZFp6R1hueWthenhFUm15clBDelIwZWNtYi0tNWlHVFd3eUtoWUpjd2NzR1daZzBnRHlCNDdXbmJST05iU0hWbG94S0tkU3B1WndiZGZVN0VCeXVhSHhIem5MZ1hUak5YX1I5OUJQTnNINlhJc1c5T214MEJ2THktMWI3NVZpNzZkOG1Lc3MzN3RGQjA4VmhBTVJBUVFVOHJiUlcxQ0xid3VSbGRZ?oc=5",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "description": "Daily Guide J.P. Morgan",
       "topic": "ãã®ä»",
       "source": "Google News RSS",
@@ -373,17 +762,81 @@
       "description_ja": "デイリーガイド JP モルガン"
     },
     {
-      "id": "7c7025f59aef00ea74cc",
-      "firm": "J.P. Morgan Asset Management",
-      "title": "Market Outlook | 2027 - J.P. Morgan",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONC1XNmJ3REROTE1BMjhDSi1NNTV1cVRYdF92SHJMd0MyREJnUmZCaWFOMUM3WkRaT0VubS1qZm4zazV2ZVBod1BLdDVoZWU4Q1RQTk5Va2ZyaTZ6N2VBcEpQVExPT1A3U0hZZUItck9KNVUzaHhwXzZsamh5enFUS2x2Qzk4anBXRjdBQUlMZEc2ellOa01OcUFqR2YzYndJV1lvXzljcE40MHFSMGYySnF0WUtUdlhic2hUVG13?oc=5",
-      "published": "2026-12-01",
-      "description": "Market Outlook | 2027 J.P. Morgan",
+      "id": "9c58bf915eeafe4efa4a",
+      "firm": "Morgan Stanley",
+      "title": "Private Markets Perspectives Q4 Webinar - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGxWSFlqUGpPYVhDZjN5cGRzWFhQd2Uzc3hSdFlKQ0J1MTJkcndtWmdnLWR0WWpmdDdqdUNfSG0zWDZXNVZHUFpDQ3pmdTJ4aVJFV3gyVlBDR1BjTFJiVHJSZEdWSV9tSXgwVVV6S3NpcFFlNWI2cVg5UHhqSHFFMUlJR1ZtOExWNlYwODFSUzFzdFFpY0xBdkd0RDJndzNGeHZucG9pbGZyQUVpNUFPRVphRTh5a0dFdWw1dWRoV1RnaGZOVkkwZEZwUWw0cnlBTzN1WkpiMmN0bU5yWUhEWDRabw?oc=5",
+      "published": "2026-12-02",
+      "description": "Private Markets Perspectives Q4 Webinar Morgan Stanley",
       "topic": "ãã®ä»",
       "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
-      "title_ja": "市場展望 | 2027年 - JPモルガン",
-      "description_ja": "市場展望 | 2027年 JPモルガン"
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "bc7420279bb6526ff587",
+      "firm": "BlackRock",
+      "title": "BlackRock UK Smaller Companies Fund | Class A - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1dZU2pRdzhCR29DUWl2di1tcEVuU1ZDWDhQYVNfSWJMN3hBUDhMMG5Na1piVXZEeEN4a0paVFJoWWI5QlVYQzdvMnVZVXNHc2I3eFBxMXE1YTlkZGpNUEttdFlYSV9wVUFXVHNRNW5XVkFNR2tiQk5PNGJzQjlxTDBHNVpvcEFvRFZfV0EteHZseXVtakJ3WEV5Z1VrZ3NySTNSNg?oc=5",
+      "published": "2026-12-02",
+      "description": "BlackRock UK Smaller Companies Fund | Class A BlackRock",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "0e28bcac73d109991f8c",
+      "firm": "UBS",
+      "title": "Billionaire Ambitions Report 2026 - UBS",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFQxaVpoLUVtXzAtQzJjWmlPdnJucFJzU3FIcFpLT2NCM0x3eGNTR2FsZk9razlXRkxPRFpoVmtBcFNMZ2x0bFRKVWVGS1FXTE5oWmNtTGxCNEVPTFFKbHNLY1FGODN3TGl1TnB6Z1hXRU1rbExnaHNDckxTTV9EUXprWEZIUkVBYW9YN3BIcVVnTExfY1E0cUYtUm9PdU1Tb3lsbkN2QnRWNEhNVWEzLTZJS19ReFk?oc=5",
+      "published": "2026-12-02",
+      "description": "Billionaire Ambitions Report 2026 UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "5a0176632afecadc4c35",
+      "firm": "UBS",
+      "title": "Daily: Buffett’s enduring lessons for investors - UBS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGdNbm9xUVlLcmxObnR2eUhXN19sYkNNSHJjSEhlOHVoQVFtNjFpQWdtSGNRc3NwNGxEWV9lNDZ2bUV5M1lFZUlwa3dzb1VBXy1pVlJmLW9KV2FjV3pwQ0tEcXdkRXlWT0JuQkswRkFPdmNJTnFPXzlJV0IyQXlOdTN1S3lFNnhXS1VGR2RrallBMF9aZno4R0NvanNqWjNGOTNRYldBcXFBdm1jeUg0TEd5MlRLcS1yZkQ5VGZrWQ?oc=5",
+      "published": "2026-12-02",
+      "description": "Daily: Buffett’s enduring lessons for investors UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "90d70853dfe5ecc41534",
+      "firm": "Schroders",
+      "title": "Private Markets Outlook 2027: five key takeaways for wealth investors - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3ZzQXk1NjQtR0tQdTFYejFqTk56TVRYa29WZlRpOHZXNklsT2dsRjNfMG1SZ0F1dUdmZjFabjUyVE1VczFLZ1daa2gzRDJ6Wkswem85ZEFpQ1JUNFRUNnBlMTRBaVQ0dHNSbjhfaHdWZ05YRkJpVHBnc3FLMkxPZ1plRFY1ZW9fMGQ1X3JiQ3gycjRoM2ZfVk9LUEhLS0RpUURMMndUckU1c19rNHlGaXZreXhhUUxkM2xiczdTY1A4WFk?oc=5",
+      "published": "2026-12-02",
+      "description": "Private Markets Outlook 2027: five key takeaways for wealth investors Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "22a5dd8e472a3b4bc99a",
+      "firm": "Schroders",
+      "title": "COP31: climate action in a multi-speed world - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUw3QXEzQk8yNUtVTmowMWkyd3N5NDA4Q2M3cmg4Wl9HakJaMi11ZjBoaFVjS0RhOUVrUzRMWW00aXdqcXp4d1VpWXVoVjlHcFpYM0w3RVU0YVdVTW11aVcyV1ZnSmNfZUJrbDVjTnlFclJiTWZWdGdJVkxuUHYtV19yVHI4RFNHb2FVX1VvaFYxbHhJNlNkR3N2d3d0TlE5NEE?oc=5",
+      "published": "2026-12-02",
+      "description": "COP31: climate action in a multi-speed world Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "f1eb4692296d3c103671",
+      "firm": "Schroders",
+      "title": "Bills, banks and borrowing: what Budget 2026 means for investors - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjVpUDROeVk4eWUyNnNxaDZ5bWFTZEJ1dkhtMjdvLUd5bVVTekluRnhickhldWJpQkhFT0F4QnFwLS1yTTl2VWpPUjJGMXpyTV85MGFFblNseTB5NUQ3X2VMU2hzTmRXY2RpWVJXRjBjWU10YlRhbWM2OU1kZF84WTE2b3RmX2RGM2trTXhWTUM3N0VTR191LWp4M3M5ODk1cGhjQjRraDFmSlZ3TzhNVHo3dEsxSGRlWkVIQ0JlOXlGcHJvaVNxX01TVlU3THE3Tm1nVzRjaUxKb25sMUE?oc=5",
+      "published": "2026-12-02",
+      "description": "Bills, banks and borrowing: what Budget 2026 means for investors Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
       "id": "8b749b5892b452a3583e",
@@ -771,6 +1224,127 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
+      "id": "c1e9dc2f57b119c44f05",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Insights to empower better decisions - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWnNPWFV6U0oyT3dlR3pTRVczc3REOWx6cFlfeHhraGtLbWFMV0JwNi1GX3pkdHNzTWFsUndYcVJuZ2xUTmV5TGg1akV2RFc3a0p2VzY5RlJKU0NVUUhvbmJSZFQ5S1FaUGdtSw?oc=5",
+      "published": "2026-12-01",
+      "description": "Insights to empower better decisions J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ff1e818087e38ec75e37",
+      "firm": "Amundi",
+      "title": "Investment Research | Amundi Research Center - Amundi Research Center",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsSWhHMEoxWk1GNVlNamx5VERtMGNLSk90b0RrUmFaeXVXQTJ5alVDVXNTV0poc2t0bVlpazEydVk0Z1EzZWxlQ2tmVQ?oc=5",
+      "published": "2026-12-01",
+      "description": "Investment Research | Amundi Research Center Amundi Research Center",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "41efe27c25a7ed1ac5bc",
+      "firm": "PIMCO",
+      "title": "PIMCO Municipal Bond Fund INST - PFMIX - Mutual Funds - PIMCO",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDhYMmlVQ0Y5bm9GakhJckZjSFlRMnk1OUVpQ21wN25feUxQVFRWbWVfaXVpRjQ1NTg1OHlGdTN5UmF0RDFVUFJ6VXVjUk96MFpGamhRZmhnRFNMLXJGUGJhcHpRVk1mRXBsdnZicl9TclluYkZnaS0wN2tpSFJwa1NzWV92eHhkZTE5ZjhmZw?oc=5",
+      "published": "2026-12-01",
+      "description": "PIMCO Municipal Bond Fund INST - PFMIX - Mutual Funds PIMCO",
+      "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "0342cd80d0337485ff56",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Careers - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9peFR3Qmd1X0R1N1hLN21raUpuMEdaOGNDQmVCZnJ0LXRCMDVJand5MnVHX0g4bUF2eF9wQTkxMUFzWC1DY2hpeEEyVWhMZF9rZ0lZREFYcGtwU05rWEF1eHdEQ0JJWmduV2RQSnBJd293NVM2RERR?oc=5",
+      "published": "2026-12-01",
+      "description": "Careers J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "2afa2439de2272428b6d",
+      "firm": "PIMCO",
+      "title": "PIMCO CommoditiesPLUS® and Bond Alpha Fund INST - PCLIX - Mutual Funds - PIMCO",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFR5ekhMX1loZFQzZkVXWjdqVnBRYzROaHNZeGhmeUYtNnVWdmdFN3FwWS1ZQlM1Rm9MWnM3YVZ1bEQ0dHpHeFNCOTJOTmxHYzZfeHJWRk1mcUQ0Unk2ZmlPcjR2SkJwNjc3X1AtbWRZaFhCdHV4UzJDVEU2anFpa05UY2R4Y0ZydmR3dWtDS0xodUxvSzJHMkt0dEJzNEMtdl9BLQ?oc=5",
+      "published": "2026-12-01",
+      "description": "PIMCO CommoditiesPLUS® and Bond Alpha Fund INST - PCLIX - Mutual Funds PIMCO",
+      "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "fc398897c2ce6379f264",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Review of markets over November 2026 - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS0J4MlBKUVpIbmJVZlF1SmJCcUozdTlSazBYUHdEdE5SZVV2eGI0QlU2TVRFTzJoMGpWb1ktUkJWTkJnSDAtUkhTbXV3SF9EcHBQdU9ldGU4UzhtRlhIUk1NUWQxc3RwaTdBcE56M0Y0Q2dDWjJ5M3BEeHdVTU9nS09GbUF3RUwyc0dHZ1JUb3A4akxycG9qMjRqN1FiaERSU1VGYUlVUWZjT2xoVjBzNUZoVURSMjFMTFQweFBmc3Q?oc=5",
+      "published": "2026-12-01",
+      "description": "Review of markets over November 2026 J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "6c1216a910714b544257",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Login - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdmozWDNtb0FKNGFPVkNwZDc1ZURvZ3Z1RDBMRldBUmNwSVZSa2FqS2lDcGh5Z09vS2FuSFlKMzF2ckw0c1ByNXpUUlBQMExWS0VHcU8tbGJjV1Z4MlZRTmtQTFZweG1sQmMzQWY3S2IwR2Z4cVNIb0ZDMjhTUklHZTdMcHRScHhGLW5wYUUySGtDLVNILThUQm05VDZ3eVI2eWpsT3JDa1JfYjFSNjE2bkRUVjJ6elBCTE41SmJFSHdOTTlmTUp2NnMwNW9xeXltTGFKbGZxUkJybkxBSXUtQ0R5NmhibHJXZFJQWlVJNWZaakRuamxrVUNhN0NwUERZYnVqdGJEN3l2aVFy?oc=5",
+      "published": "2026-12-01",
+      "description": "Login J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "9b5dd9bac4782cba376b",
+      "firm": "Fidelity",
+      "title": "Consulting firm London Economics International joins CPCS, expanding its global reach in energy, transportation and economics advisory - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSmZWTUlwZEF3YkdyVUpIczZkejY4RWw4dUNYTFFjN2R4czAwbUtrd2tjbng0cEFzRkFYYTNYeFpsLWRSLWJFMzVDeGdsSDdEZ2V5SVdqbkVyNjZaaTJvRk12X3NRS3dlWlBIN3poX2tiTTFjQ3hwS3dhcTQ5SUVXSkczQXNOZUJvNVE?oc=5",
+      "published": "2026-12-01",
+      "description": "Consulting firm London Economics International joins CPCS, expanding its global reach in energy, transportation and economics advisory Fidelity Investments",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "0670bda4af335ab13bac",
+      "firm": "Schroders",
+      "title": "Malcolm Melville - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TMndCQmE0Ym5tTS1kcmNWUXFCOE5hZVZjT2p1ZUVBanBxRzZVb0g4UVpPaWVjY0ZDWmhiNldwZHZyRmNYNkk4cmJRT2phUHZMc2lxRVVEOUVGamxyYXB2OS1ldmtSWG0xdXotVmxSdlRzX1ZKcGVvSUpkUQ?oc=5",
+      "published": "2026-12-01",
+      "description": "Malcolm Melville Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "7032385f1f5941760c2a",
+      "firm": "Schroders",
+      "title": "Private Markets Investment Outlook 2027 - Finding value in a higher risk environment - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcGhmcEZtRnZyLXNxbkVWLVFPazZFcXdsVGNra0JkR0ktVWNBc3gtUXFCWTZJaW4zOGx5TTF5ZkdrdHZzbmJLYXBVWVBuanVfekRSLTZreHVrOEZxS1JpLXlvTzA3bUoyeXctdkFjSVQ0WC1DLTZReEdNS1JaLVZxNzhOdjFjbklJbnROZHYtMGpkNC1jQjc0Vy1kNjJldC1ORUxEM1N4eFpPMUF0Y0E3NktQc3pxdUdxTlpHZ1Iya0NvUzdEZzVRbkh6RTE2dUluM2txVnZR?oc=5",
+      "published": "2026-12-01",
+      "description": "Private Markets Investment Outlook 2027 - Finding value in a higher risk environment Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "55a8cb0a540ec82cf981",
+      "firm": "State Street",
+      "title": "The Fed’s K-shaped dilemma - State Street Global Advisors",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84a3VuWkVkZmtoVmNyRDdZQlJRMGttUm1EVHJYaHVrNk1wUUxQcUdpY29zSm1mSXRraWY4WllDZGx6OGNXUUdObF9FQzc3MmVfRFZ0T2RyM3FZQVJfVVlHMVd1al9MRXdQOXMyeV9jLWI5Z1NXR3NVZllZN2pWcEk?oc=5",
+      "published": "2026-12-01",
+      "description": "The Fed’s K-shaped dilemma State Street Global Advisors",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "e2162cdf7d47c3cd6101",
       "firm": "PIMCO",
       "title": "ETF Market Updates From PIMCO Portfolio Managers - PIMCO",
@@ -991,17 +1565,6 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
-      "id": "c1e9dc2f57b119c44f05",
-      "firm": "J.P. Morgan Asset Management",
-      "title": "Insights to empower better decisions - J.P. Morgan",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWnNPWFV6U0oyT3dlR3pTRVczc3REOWx6cFlfeHhraGtLbWFMV0JwNi1GX3pkdHNzTWFsUndYcVJuZ2xUTmV5TGg1akV2RFc3a0p2VzY5RlJKU0NVUUhvbmJSZFQ5S1FaUGdtSw?oc=5",
-      "published": "2026-11-30",
-      "description": "Insights to empower better decisions J.P. Morgan",
-      "topic": "ãã®ä»",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
       "id": "009089f392cbe17ce4ec",
       "firm": "Morgan Stanley",
       "title": "The Signal Roundtable: Healthcare’s AI Opportunity - Morgan Stanley",
@@ -1124,17 +1687,6 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
-      "id": "ff1e818087e38ec75e37",
-      "firm": "Amundi",
-      "title": "Investment Research | Amundi Research Center - Amundi Research Center",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsSWhHMEoxWk1GNVlNamx5VERtMGNLSk90b0RrUmFaeXVXQTJ5alVDVXNTV0poc2t0bVlpazEydVk0Z1EzZWxlQ2tmVQ?oc=5",
-      "published": "2026-11-30",
-      "description": "Investment Research | Amundi Research Center Amundi Research Center",
-      "topic": "ãã®ä»",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
       "id": "612de2eac5ce20669e2a",
       "firm": "PIMCO",
       "title": "PIMCO All Asset Fund INST - PAAIX - Mutual Funds - PIMCO",
@@ -1178,6 +1730,73 @@
       "topic": "æ¯æ°ã»éèæ¿ç­",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "a2b2fb5c14cbff43d76b",
+      "firm": "J.P. Morgan Asset Management",
+      "title": "Weekly Market Recap - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU2ZnT3JtcXZ0WkNvc2Q1UkhZTkhJUDZUbEJEbW1Jc29BUEtTN2o4eUdFS29fTTNibDhPZjF2SFIyMlF3dENOR0NwVlJrUUtzRVFTMWRpMlVteWMzaFZJQlo3TzVPTmxkcXQ1anA4V1FpRm1vTE1xOGhXSmtXd24zeF83aVExSkVNcGNybWJVaW1xdDNqWEw0MEVJT3p2U0pxeWJ6ak84bHY4MFFlMFZ2VkdTUVg?oc=5",
+      "published": "2026-11-30",
+      "description": "Weekly Market Recap J.P. Morgan",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "f91689513bc66f67d37a",
+      "firm": "BlackRock",
+      "title": "BLACKROCK AUTHORISED CONTRACTUAL SCHEME (2) PROSPECTUS 30 November 2026 - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNEljUEItWlZtRU9OMDVfVTVBUzhraTFCOU4tSS1sLWROWnVUMjdyNHZBX2NqQ1M3U0VHWkRFZG12b040N1k5R2lRbVk0emlXbHdVU090ZDdaN2pPZGNuT2VUc3lZbEItbE9LVThzaE04aUdmY0NpNjJLdkt3Tlh1VWdMLVNJWXFUbE5aQms5SjRMT0ZUSDFBN2hxMFVpSnNSV3lYRnI2OEF0czQ5N3k5MW1WTXdqaF9qN2J4WWlBTGk?oc=5",
+      "published": "2026-11-30",
+      "description": "BLACKROCK AUTHORISED CONTRACTUAL SCHEME (2) PROSPECTUS 30 November 2026 BlackRock",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "dc806301be0e211f9515",
+      "firm": "BlackRock",
+      "title": "iShares Enhanced Large Cap Value Active ETF | ENHV - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91b3NSZ3RMYU80bFk3bDh4VEhjMl9WQTRuLVRucHMzSURRRDBoOVhPdThoWTVGTmF2and2S01RRTNPWkI2eVcxaVF4bzlBa19XaXVnRDFxUFA4VnhyU0JiUV96NTVLUnc?oc=5",
+      "published": "2026-11-30",
+      "description": "iShares Enhanced Large Cap Value Active ETF | ENHV BlackRock",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "e2d5e9b8aaebee21fbb4",
+      "firm": "Schroders",
+      "title": "The end of the beginning for the energy transition - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHoyalJnRDNOaUJpTE01bjkteUh3Z2s3SWk2X1VQSjAxT2tVbHVLRlpDZDR1NkNNVnJ2OWUwT0stWURueHE4MXVfUFRkY3Y3aXBTMXhNZzVPVFYtMGdlVDRfMUZfNk1OYTlPSmR0cnhMc0xFUEU5dkZHbVJwSU85MS1iLWZnYjRZaF9GTXJ5WjZHaDRtNUhJZExPUm9Sbm9wbmZBMk5OeUlTZFk?oc=5",
+      "published": "2026-11-30",
+      "description": "The end of the beginning for the energy transition Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "6c30b79052aa197b534e",
+      "firm": "Schroders",
+      "title": "Weekly US bond market update: The Fed is not finished, but bonds are looking more attractive - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWFObXJwMDMwLS1uV1dScURiMEpMQlhEZ1VjMzJzcUVHYTktWDhVNEk2bzFYTDZTVVQyQUxWRnFHbUhtRUJHM0ZZVzVHYTN6RUxnZ2N5T0hULXVCeGowMGdlMXZDZTVlYkNUckIxLWRGbVU3WWVhQzJOdTBleEE4OHdvZFBxdEthcXczeTFlOTh0MGhPaEVyN0N0VEtCbl93aHFQRy0ycWY1UnF5SU0tWlNna0tyalFCRVlaYWtqUmRwdThidUNrc1pTWVF3SVQzcTl4LW9MOW83TC1vWG51dm5kZw?oc=5",
+      "published": "2026-11-30",
+      "description": "Weekly US bond market update: The Fed is not finished, but bonds are looking more attractive Schroders",
+      "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "12d55b40005b5fb43bae",
+      "firm": "Schroders",
+      "title": "The demand illusion: why record AI adoption isn't enough - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGVuTTRid3oyTVZmV1hTZkROel9sMkMzd2kzT0xCZk5pWUNhMzMtcUhyckdfYWVsYTNqUS1YUHJTZWdwNUlpbUFjRnJDbXpFdVd4OHBUVmsyTW1WbnVzeUxYLXJrRlNYOUFIVVR0SEZGZElEWnVFTUpmUzd5enNKdU40N3dMSTVscjFFazdxdVp6VzZ0bk9FMUhOc1pfSzBrVWhGSnFFZTRqZTJMLXBqZjB3?oc=5",
+      "published": "2026-11-30",
+      "description": "The demand illusion: why record AI adoption isn't enough Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
+      "excerpt_status": "å¬å¼è¨äºURLæªç¢ºèª"
     },
     {
       "id": "143ccd392ff234c457a8",
@@ -1296,6 +1915,39 @@
       "excerpt_status": "å¬å¼è¨äºURLæªç¢ºèª"
     },
     {
+      "id": "c3f153705b08596ea57d",
+      "firm": "BlackRock",
+      "title": "BSF UK Equity Absolute Return Fund | Class D2 Hedged - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVNKdVRNX1lURVBJS0lCRG1GMFVVZDNfck9fdkdtZGVUZEtjZ0hWejRaSm0wZnpieFRjcUktM3hVRnlvVi1ZQ0duLTAxWWFJX3N3OVpBeG5SelU2WkJYUC15N0F5XzZJdDVGbEpadE04ZnQ5SldWdFo5azZMSEljVlY1UnhGR2F3MHl5VnhxLVRZbEFxZkd0MEZLaXZmWTVzQzdweA?oc=5",
+      "published": "2026-11-29",
+      "description": "BSF UK Equity Absolute Return Fund | Class D2 Hedged BlackRock",
+      "topic": "æ ªå¼",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "dc11012f117d3176653b",
+      "firm": "Schroders",
+      "title": "Investment Outlook 2027: a time to be intentional - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGZJaHZpWkVHMEhPSnpoRDBHV0hhZFp4QTJfc3Z0LWRBc1BsMjVHRnRQdVVYUGRaR3pGNGZmX3dfS2wzcmNLUFpDWlFwdERfLVpZYjBTVlFQV19JM1pUYjNrRVdScExTNm12NXdFRW14RTlLWVZqdnpoLXgwM0pnMjhPblRaZ1EtalVreXg3WUk2c3FYWnlXcUU4MW5rSHRlQXkwLUZHcjU?oc=5",
+      "published": "2026-11-29",
+      "description": "Investment Outlook 2027: a time to be intentional Schroders",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ac47ff42c9492c4f8b68",
+      "firm": "Schroders",
+      "title": "Fixed Income Outlook 2027: higher yields strengthen the case for bonds, but challenges remain - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMGl1YmpCc0E0OVltOHJfelJhN3BZR3I1ejloQ3dIRjczRzUtVllrNUhGeHN4VkpTWGYyc0tSOVNzZ1ZobDNVdVpQc18yOGtWd0RFLWNjRGJLenpYeHhsYW50UkR0YnpNZlR3dkhEeC1Oc2lqT3ozMG11ckpvWEEzeWhCdGdOQVlOMkJHMy1wLUVGSmtDSG9WZ0o2cVl1MUFRd0VIcWpvUFhCR0tpNlFPMm5tY2p5eHlpVFVXLWF4ZUltLUxoWGZrbmQwbHM5MzY5WHA1dEdnTXE3QjFFcTdjUWMzUGtYeGVqYjNR?oc=5",
+      "published": "2026-11-29",
+      "description": "Fixed Income Outlook 2027: higher yields strengthen the case for bonds, but challenges remain Schroders",
+      "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "c99fa1da6e40bdef2c12",
       "firm": "J.P. Morgan Asset Management",
       "title": "Careers - J.P. Morgan",
@@ -1359,19 +2011,6 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
       "title_ja": "分子診断市場は9.7%のCAGRで2031年までに339億米ドルに達する見込み: Wissen Research - Fidelity Investments",
       "description_ja": "分子診断市場は9.7%のCAGRで2031年までに339億米ドルに達する見込み: Wissen Research Fidelity Investments"
-    },
-    {
-      "id": "080c053fbe6f39f60097",
-      "firm": "BlackRock",
-      "title": "The new rules of diversification: IAP podcast - BlackRock",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnFkOTBoLWR5WGMySDFWNFk2MWVwMUczNk5JeEdLZTd2WVR3emRhZkgtU0dZTWFzUk5rbnkzSll5bDZPQmtyekg0a3dmX3l2R3RwOXdlOU1xU1E4a0NsT2dtZ2dFUFYxTUlPZ2dnbGxuMlF3NGxzb3h3ck9EMHB6SW1fd0ZncFRHZ3FzeGswWkRnMXFuRGdQTUlVZG5FdHB0VGlhZGF1UkZCQkU4VVpxQk1ocnM5cDhsd0lJR0VGRQ?oc=5",
-      "published": "2026-11-28",
-      "description": "The new rules of diversification: IAP podcast BlackRock",
-      "topic": "ãã®ä»",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼",
-      "title_ja": "多様化の新しいルール: IAP ポッドキャスト - BlackRock",
-      "description_ja": "多様化の新しいルール: IAP ポッドキャスト BlackRock"
     },
     {
       "id": "7b20b01f1054b19f0bd2",
@@ -1640,17 +2279,6 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
-      "id": "41efe27c25a7ed1ac5bc",
-      "firm": "PIMCO",
-      "title": "PIMCO Municipal Bond Fund INST - PFMIX - Mutual Funds - PIMCO",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDhYMmlVQ0Y5bm9GakhJckZjSFlRMnk1OUVpQ21wN25feUxQVFRWbWVfaXVpRjQ1NTg1OHlGdTN5UmF0RDFVUFJ6VXVjUk96MFpGamhRZmhnRFNMLXJGUGJhcHpRVk1mRXBsdnZicl9TclluYkZnaS0wN2tpSFJwa1NzWV92eHhkZTE5ZjhmZw?oc=5",
-      "published": "2026-11-27",
-      "description": "PIMCO Municipal Bond Fund INST - PFMIX - Mutual Funds PIMCO",
-      "topic": "åµå¸ã»éå©",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
       "id": "01d5b8e18b7bb72e2712",
       "firm": "Morgan Stanley",
       "title": "Morgan Stanley Global Consumer & Retail Conference - Morgan Stanley",
@@ -1701,6 +2329,39 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWotM3FEVGxmM1FfMk8yUHB3QXB4MkpxNG5hNE5HMDVVNWgwTElNVWgxeGk2MjMyUFB3QnN6WTUwVG1uNkNLMDNTdmdfQzJJQkIzUWJvZ2pCZFZDNGVFOEEyVEpWeUFvQlRYTGdJay00aFVoSm9KZ3JNbXRUV084TWE2bw?oc=5",
       "published": "2026-11-27",
       "description": "PIMCO Income Fund I-2 - PONPX - Mutual Funds PIMCO",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "4dfe5061e80a22f24c49",
+      "firm": "Morgan Stanley",
+      "title": "Hugh C. Briscoe - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObmhwVHN3eHU0SlBxSWM5S18yRE1iQ21LS0xIN2EwR3Q3N1kya0ZEVm1JNVBvSkRKYTdMYUY2Nnc4aXc5c3Zia0ZaRDRaMnFKVV84akI0Z1dreVdTVUR1TXp0TzlTWXpVNFNSTmNZWngta3NlSUNDeF9wd3ByenpnMGcyR25CeUtkNWNPUTQycjBJVEdVNURySkNpdlhnZlh1LWFFNXlZVWlrSTNYRkFTMVpMUzhCZHVkMUc4cWZtUF81a3pTemc?oc=5",
+      "published": "2026-11-27",
+      "description": "Hugh C. Briscoe Morgan Stanley",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "9192e2c5caf907a53eb4",
+      "firm": "Morgan Stanley",
+      "title": "Amay Hattangadi - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlE4WWhIU2o3Nm8xcUxNRjhLMjI0R1lYOTc3UU5tLWwydTZ1ZF9sYVcwSEUtTmV3cmpIcWhGLXd0a21PSG9iWURxWDRYcU56aWNsSG9Ga3F5dVFsaUFUYXhMYTdBa3JqZ0JDZEtnYWdfZ0ZVa3RKNW55UkcxVE9YYklYbnJtZG00VkNMVUkwZjVxQ2dYS2FINTVoTXl4Y2lxckdGcGV2XzNZbERmZF9rZHhodXUtSEVqR0JGbzZRM1JpN0g1OWZRNjJpalI?oc=5",
+      "published": "2026-11-27",
+      "description": "Amay Hattangadi Morgan Stanley",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ab21e319b43578605bdb",
+      "firm": "PIMCO",
+      "title": "PIMCO Global Income Opportunities Fund A - PGI - Closed-End Funds - PIMCO",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUW03REJocE12R0dzN1JBNmFzblptNEVEeXdGY1FiTGdld1hNa21NVWJnWmQ1OEdNMWNpWUVZWi1MWXYwVXMxMVdUYWI5UDF3U3BaZmhrbHkzSGJBYUVMN2txUG92QWNHakh3c2dGWDl2MUJRRU9RMGNLQmlWZXVoU0JwSjl3VGt1NW9lRkgxZnE0d3liQ2RZTTZ3d2RlaGQ3LXc?oc=5",
+      "published": "2026-11-27",
+      "description": "PIMCO Global Income Opportunities Fund A - PGI - Closed-End Funds PIMCO",
       "topic": "ãã®ä»",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
@@ -2274,6 +2935,83 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
+      "id": "8a4a347023ddd2435476",
+      "firm": "Morgan Stanley",
+      "title": "Suminter India Organics Private Limited - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0JZM0doNC13S0JkWXBObmJwakxZeGpDMUJNYmw5WUxCbHBxRjBkLUtCYUsxZ2RUSm1zajFzUmk3MzNRUzJldHdPZDZnY2hCNXZlX3NlY2ZJdFltWVJidTZuTF90MGRaS0VjVFFvZEx2UXllemR4Q3p0NHNMSW10NjBUVFlIc1JvSzg2QndSTzhfbG5NWTVBdnNPbEV1d1I2eVlPdWlqazRwRTVTZTd4UEc5T1dpdUU?oc=5",
+      "published": "2026-11-26",
+      "description": "Suminter India Organics Private Limited Morgan Stanley",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "274d2bb8b6a58ac58e0b",
+      "firm": "Morgan Stanley",
+      "title": "Scott Cederberg - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUNTOWZXUjJqaXhySE1yODQ2MmRCSXZjazctb1RSY0ducGQ2Njl5X1VPZXJ6eDJWQjkyM25pWXBFYkNUcTdsSzFBRXh4ak9lXzVvVV96bk9sU2ZneGFQZ3lVRkk0MGlIZGpiLTVRRXh6R0pWdll1aG5wZ1luMXR2UXJGcm9uRnMtdXljVnJOTjRJUGcwbld0WFI1YlRVNGFUWjNEVk1uN1Fpc0o0WGp4VHV2MzI3NzE5R0xQM3d5VU5EVnloajV3?oc=5",
+      "published": "2026-11-26",
+      "description": "Scott Cederberg Morgan Stanley",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "23c83c2e61e374d1c22d",
+      "firm": "Morgan Stanley",
+      "title": "Institutional Investor - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4cWk1a1dGQ2RPVHlpZklLa1RrbWprZnZ1LUk3M0swQ3hzVXAzWVNLZ3QzT2o4bUtLX1lUaG1QcURGTXhfaFE1VU5RLTV0c3ZUZGQ1NjdCT1NKYUo1WmNiWktRWW54aWllel9UQ3pyQkVsVFV3?oc=5",
+      "published": "2026-11-26",
+      "description": "Institutional Investor Morgan Stanley",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ffe794b94df0c103b5d5",
+      "firm": "Morgan Stanley",
+      "title": "Diversity & Inclusion (English) - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFI3QnZjNFdLamVMVWJwMmpUa19CUEM2OC1Ubm5Zd094b254MEphb2xlbEJZTmFlXzlSQ2VzbE1RdEVnU2JRSVFzM2Nwdy1XRzhReExKREVSNFNCNTQ4R0NfM0RyQm93Qkx1cjZBWVFlSkVoM0xpS3IxWDV6eWNmcU5fLXRNdVJYcmVCdVd2cVdoODZ3QWZwZVdOSkRoQ2Vo?oc=5",
+      "published": "2026-11-26",
+      "description": "Diversity & Inclusion (English) Morgan Stanley",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "3ca3615aa5cd037503d6",
+      "firm": "BlackRock",
+      "title": "BlackRock Dynamic Diversified Growth Fund | Class A - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdkY3MGNjazdaNlQ2Ync3SWxKREVab0wzWk9PWjZCelVQdjg2Y1JGYlpPbGNHZVlLeDgwRzVLZk5FbklLNFhjekdkaXA1MFE5RjZzVm5FSDgzRTFQUjlMS2p2YlkzdlhDa3VoMmQxRTlQRzJGZ00zNWoxaVdYVHZEWlQ5MkZndEY4V1dzb1dweVAzVTRvaldZWVhhTmNxZ3NhMmRSNzBOSWk5ei1S?oc=5",
+      "published": "2026-11-26",
+      "description": "BlackRock Dynamic Diversified Growth Fund | Class A BlackRock",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "aa7d7729cb791374f557",
+      "firm": "PIMCO",
+      "title": "PIMCO Stocks PLUS Long Duration Bond Alpha Fund INST - PSLDX - Mutual Funds - PIMCO",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeWN4a3Q0VTAwb3hxdk1CaURwV2JnZkdCZldFNDM1WEo4X1pZbTN3ZTA4Uk5iVjFBZER6a0NMNHBuTUJrdllMM0pzRzZYVDRYRDZ1XzlPT0tiXzRNbW80N2xIb1Fza3N0WHlKY0R0VVZxNXVFWVA3dzR2RXhWaVZmZS1lWGpnSzlMbmNxSWpvTnI4S3Ytemo3MVlKRnlteEJ5STlxaWVHLVF6cmVD?oc=5",
+      "published": "2026-11-26",
+      "description": "PIMCO Stocks PLUS Long Duration Bond Alpha Fund INST - PSLDX - Mutual Funds PIMCO",
+      "topic": "æ ªå¼",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "9faa78aa3605ff1a1a41",
+      "firm": "PIMCO",
+      "title": "PIMCO REALPATH® Blend 2070 Fund INST - PAJDX - Mutual Funds - PIMCO",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3B1ektLRThDU05wOWI4c0R6anlublBmUmxmZmU1Um5BV1JINjN4bHpOdGJzek81d1F2dWZCZDZJNi1zdWVoUDFKMDFTOHJ6YTdieGxldHgxTUFpaGU2RkNxZ1h0enBHejFDaDJ1elJIMkhkZVNKRldwZGdVLXhRWkRRN3B3ejg1eDNNeUJlbnFKZU1OUEE?oc=5",
+      "published": "2026-11-26",
+      "description": "PIMCO REALPATH® Blend 2070 Fund INST - PAJDX - Mutual Funds PIMCO",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "9e1362aa2b091c9a7662",
       "firm": "PIMCO",
       "title": "PIMCO Multi-Asset Alternative Fund (PMAF) - PIMCO",
@@ -2662,6 +3400,17 @@
       "published": "2026-11-25",
       "description": "VIDEO: 2027 Market Outlook - Healthy macro growth, attractive yields, and opportunities with alternatives J.P. Morgan",
       "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "ae9f51e4311d6a547546",
+      "firm": "Fidelity",
+      "title": "Top 3 Investing Ideas for High Growth in 2027 - Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2FjUzZ2QmdGOGh1anhZaGNGYXNiMWNTd0RMTHN4UjBOUkZUMFJOajgzNVZFSk9YYk1CUFR5aXlJdFpPNDBUQXlHVnRqMHoyUHRGZ2tRaVdHZDNhaGdzNjJQWGIzalF6LTBmWnE5RVhxenF0ckZ0YXBoVjdDdExqaFZKMHBmakNQdWFfMWVHcw?oc=5",
+      "published": "2026-11-25",
+      "description": "Top 3 Investing Ideas for High Growth in 2027 Fidelity Investments",
+      "topic": "ãã®ä»",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
@@ -3531,6 +4280,17 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
+      "id": "53fefffc021534cdd1f9",
+      "firm": "BlackRock",
+      "title": "Videos - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
+      "published": "2026-11-23",
+      "description": "Videos BlackRock",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "8f339a453f655e55b623",
       "firm": "J.P. Morgan Asset Management",
       "title": "Irena Alagic - J.P. Morgan",
@@ -3682,6 +4442,17 @@
       "published": "2026-11-22",
       "description": "Market volatility: has the outlook changed? Schroders",
       "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
+      "id": "2cdc9ba3a5f308303d22",
+      "firm": "Schroders",
+      "title": "All bonds are equal, but some are more equal than others - Schroders",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWF9BdEFaMjhTV08zbDloQ2ExZm52Vmt2R3Z2b25fQVRBUTJJVnBadmVYaFdIRm4zaW51TWJxNEI5OHh3RzU4dkNiQ1E5TUluNVJpTk9mRzlhV2NTb19zdTJfel9GS1R2V2lwNjVhMTlZSHNOcXJYb0VHWWFQTTdFcG5WU2Rsd2VaUElORnlOa1JCQ2VHWXZkVllwQVA2MDNTVjE0UTNLdEp3VTR6VG5yT0RRQQ?oc=5",
+      "published": "2026-11-22",
+      "description": "All bonds are equal, but some are more equal than others Schroders",
+      "topic": "åµå¸ã»éå©",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
@@ -4507,6 +5278,17 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
+      "id": "2f49303bca11cd52f3d3",
+      "firm": "UBS",
+      "title": "Year Ahead 2027 | Sustaining resilience - UBS",
+      "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxPOURIbC1jRlYtaXBhRE90QURxU3ZyRS1NWENicnNzdmtPRW8wN2FlbWhDT3M5ZDFXYm8yMGxsb2ROTU1ZM1ZvOXpLSFRwdW4zQ2t5bDhjOTFQRFIzbnNIT0VyQUlqWEc3T2hPeGZ6dWpqQzJzNThDS081Z2xRV3dYdGlYbGNTaTRLd25yRFY4YW1KcmEzSDFZaE9mWUNXTmZfMlRfOE5tS1lleFVUMWtMdU40RW5rYm0teHQtM3Eyb2lVUGVmXzhTRjN1QkFUd2s0d0lhSzc2QkhvX01NYzJtUXZlRWE3UGdfbWVRdG5OUjBOdGlCaUhqUVBJZ0pxQmVCUk1DOUxURl9EUG9PVHplcVE4NUs0UjhpR0N1WnJWbGhtZ05vc1lNcXRVMEx0Q2lhRGgzQjQ1STNXRXpUQkNHQU1SLWJyMVNYOHBYdDZ1VHZnOHhlUmhDbzFfRjRpN29LYVlhcUR0cDhVU0ZUb1VDcW9hWG9uaDVXX1V6SW9uU0ZqZHhENkVUYWI4a3R6ckJQLXZnNlBlWHNrZDdlQlZxdE1lRENUdm1fVW9KYjN2MXBfYTRKX0VlbXBnSng5cnZLdkg5Y2gxQ3ZaUElQdDJpMjdYS2hfYzRvdUdLcE5LRWIyV245QzE3dkpDNEJTa1h4eTlYbkY0Zy1mNlM1TGdkVzRuMnpjb29qYTdHU1NwYmVKa1JnRDY2Q0JmQ3cwZjdB?oc=5",
+      "published": "2026-11-20",
+      "description": "Year Ahead 2027 | Sustaining resilience UBS",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "8a2c9d934796d60c156d",
       "firm": "Goldman Sachs",
       "title": "Announcing the Vice President and Executive Director Class of 2026 - Goldman Sachs",
@@ -4800,17 +5582,6 @@
       "published": "2026-11-19",
       "description": "Global Institute Dialogues: Clayton Swope on The Future of the Space Economy Goldman Sachs",
       "topic": "æ¯æ°ã»éèæ¿ç­",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
-      "id": "0342cd80d0337485ff56",
-      "firm": "J.P. Morgan Asset Management",
-      "title": "Careers - J.P. Morgan",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9peFR3Qmd1X0R1N1hLN21raUpuMEdaOGNDQmVCZnJ0LXRCMDVJand5MnVHX0g4bUF2eF9wQTkxMUFzWC1DY2hpeEEyVWhMZF9rZ0lZREFYcGtwU05rWEF1eHdEQ0JJWmduV2RQSnBJd293NVM2RERR?oc=5",
-      "published": "2026-11-19",
-      "description": "Careers J.P. Morgan",
-      "topic": "ãã®ä»",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
@@ -6485,17 +7256,6 @@
       "description_ja": "株式市場の底が見えてきた モルガン・スタンレー"
     },
     {
-      "id": "2afa2439de2272428b6d",
-      "firm": "PIMCO",
-      "title": "PIMCO CommoditiesPLUS® and Bond Alpha Fund INST - PCLIX - Mutual Funds - PIMCO",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFR5ekhMX1loZFQzZkVXWjdqVnBRYzROaHNZeGhmeUYtNnVWdmdFN3FwWS1ZQlM1Rm9MWnM3YVZ1bEQ0dHpHeFNCOTJOTmxHYzZfeHJWRk1mcUQ0Unk2ZmlPcjR2SkJwNjc3X1AtbWRZaFhCdHV4UzJDVEU2anFpa05UY2R4Y0ZydmR3dWtDS0xodUxvSzJHMkt0dEJzNEMtdl9BLQ?oc=5",
-      "published": "2026-11-17",
-      "description": "PIMCO CommoditiesPLUS® and Bond Alpha Fund INST - PCLIX - Mutual Funds PIMCO",
-      "topic": "åµå¸ã»éå©",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
       "id": "e10c1b9592dcd2250a0b",
       "firm": "PIMCO",
       "title": "Investment Experts in Fixed Income & Alternatives | PIMCO - PIMCO",
@@ -7542,17 +8302,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekVnR216c2ctdEgxaHc5OWlkZV8taDJRbENpN0g5VEdhdlFrVzg4RkxqOHkxTWdwakNxYlFUUlJWdXhYZVdUSlFlTURiNGotUkNhSlRDcVlIZ29RWnJ5UVhhY2xNb1YyamtKeGptV3A3aTdVX3EwSnFJM1dqNXF4eVVJdUR2NTZBbjNfenhCOWdvNE0?oc=5",
       "published": "2026-11-16",
       "description": "Post-election retirement policy outlook | State Street State Street Global Advisors",
-      "topic": "ãã®ä»",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
-      "id": "53fefffc021534cdd1f9",
-      "firm": "BlackRock",
-      "title": "Videos - BlackRock",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHBBdm5LR1VrX1F0cXFPS0JQLXBHUTRIYUdRRGJjVkNabVBEM1VkT0hKcUVIWG1RN09WUkIxSGFzMnZiZUVVd0JTNU9qMUN4Y1VLSkhUeDlRdlFaZk5QUmlPY2xCanNoOWJCSmxZTzJjX1FnQ0VYbFl4cXBLejBiZkE5LVl5UFU3LUE?oc=5",
-      "published": "2026-11-16",
-      "description": "Videos BlackRock",
       "topic": "ãã®ä»",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
@@ -10580,6 +11329,17 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
+      "id": "f44ac06d0c934bac8ab0",
+      "firm": "Morgan Stanley",
+      "title": "High Yield Market Monitor – Q3 2026 - Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzViUHNiUFdiaGl1dDhXcHNhRmVyUU1CcEhhYzlIeFhRbzdjZGEwR3Y4cTJNUWtMQ1ZjdHFnT0d6SFVtOVlxY29oMDVmWWFNeHB1ckJOLWxvN2RFSVZhRnllY2dRSXRaYy0xWWxlUmlrNGNNenRHdzZrWndwMV9fck02bk1PMkhVTUQ3UFllajBxOWtrU2Y1bHJHYTlaYmFIUDYzNFZwSGIxM3Y5YlRXM2FJNi00S1Aw?oc=5",
+      "published": "2026-11-08",
+      "description": "High Yield Market Monitor – Q3 2026 Morgan Stanley",
+      "topic": "åµå¸ã»éå©",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "e112aa7809df048cc894",
       "firm": "J.P. Morgan Asset Management",
       "title": "JPMorgan Private Markets Fund - J.P. Morgan",
@@ -11827,17 +12587,6 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
-      "id": "fc398897c2ce6379f264",
-      "firm": "J.P. Morgan Asset Management",
-      "title": "Review of markets over October 2026 - J.P. Morgan",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS0J4MlBKUVpIbmJVZlF1SmJCcUozdTlSazBYUHdEdE5SZVV2eGI0QlU2TVRFTzJoMGpWb1ktUkJWTkJnSDAtUkhTbXV3SF9EcHBQdU9ldGU4UzhtRlhIUk1NUWQxc3RwaTdBcE56M0Y0Q2dDWjJ5M3BEeHdVTU9nS09GbUF3RUwyc0dHZ1JUb3A4akxycG9qMjRqN1FiaERSU1VGYUlVUWZjT2xoVjBzNUZoVURSMjFMTFQweFBmc3Q?oc=5",
-      "published": "2026-11-02",
-      "description": "Review of markets over October 2026 J.P. Morgan",
-      "topic": "ãã®ä»",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
       "id": "59324ecde61b00d6ebb3",
       "firm": "Morgan Stanley",
       "title": "Growth Equity Investing in Private Markets: How Times Have Changed - Morgan Stanley",
@@ -12214,6 +12963,17 @@
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     },
     {
+      "id": "782414e8ba1e5c0504c9",
+      "firm": "State Street",
+      "title": "Multi-asset solutions and model portfolios | State Street - State Street Global Advisors",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdldzOUg1bEs2SlFvZjU5aWUxeHk4Y29mU0tQUUMyN09WWklQWERBWWJvWFpPQ0Y4Q1BCTlM4T3FhZzQ3aV9zSHQwT19KMk5wTU9nOW4xZDRpUVY5RkRZV3dzNzFzQWdKd0xlUEg0WEtsWWFjZnlvZl9wQVlyQWRJa1NxVC1fdmRUU2VySXhESjQtU1d6RVJRSXIwcDVPdVk?oc=5",
+      "published": "2026-08-30",
+      "description": "Multi-asset solutions and model portfolios | State Street State Street Global Advisors",
+      "topic": "ãã®ä»",
+      "source": "Google News RSS",
+      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
+    },
+    {
       "id": "364136e7e4ea8ae00c39",
       "firm": "BlackRock",
       "title": "BGF ESG Emerging Markets Blended Bond Fund | Class D2 Hedged - BlackRock",
@@ -12386,17 +13146,6 @@
       "published": "2026-06-10",
       "description": "Investment Podcast by BlackRock - The Bid BlackRock",
       "topic": "ãã®ä»",
-      "source": "Google News RSS",
-      "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
-    },
-    {
-      "id": "27ccf7e2f806fa8903ed",
-      "firm": "PIMCO",
-      "title": "Your Source for Bond ETFs, and More - PIMCO",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lRDF1NjN6X3oxaElTTm1RdGk0Q2tPTkpqeU5LczI1ZTA0dU1KS0JrZ24ySmVlMXRqZlJxejU4ZjJOa1lwMzFPbHRQZVBYMFhjcHFSSFcxZXFVSnZQcVBhaW5fZEROTWRnUHc3aUFnc2kydzVjQ3JFQm44cWNScVU?oc=5",
-      "published": "2026-06-05",
-      "description": "Your Source for Bond ETFs, and More PIMCO",
-      "topic": "åµå¸ã»éå©",
       "source": "Google News RSS",
       "origin": "æ¤ç´¢ãã£ã¼ãï¼å¬å¼çºè¡¨æªæ¤è¨¼ï¼"
     }
