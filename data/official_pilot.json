@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T03:30:24.026727+00:00",
+  "updated": "2026-12-23T02:50:45.594792+00:00",
   "pilot": true,
   "method": "v9: broad-market; bounded dual-provider machine translation; excerpts not summaries; dates unverified; no stance inferred",
   "stats": [
     {
       "firm": "Goldman Sachs",
-      "official_url_candidates": 6,
-      "tested": 6,
-      "extracted": 5,
+      "official_url_candidates": 5,
+      "tested": 5,
+      "extracted": 4,
       "error": null
     },
     {
@@ -71,21 +71,21 @@
       "official_url_candidates": 0,
       "tested": 0,
       "extracted": 0,
-      "error": "RuntimeError: All discovery methods failed: HTML https://economic-research.bnpparibas.com/Thematics/Artificial-intelligence/en-US: ValueError Redirect outside verified official dom"
+      "error": null
     },
     {
       "firm": "Schroders",
       "official_url_candidates": 7,
       "tested": 7,
-      "extracted": 0,
+      "extracted": 2,
       "error": null
     },
     {
       "firm": "Amundi",
-      "official_url_candidates": 0,
-      "tested": 0,
-      "extracted": 0,
-      "error": "RuntimeError: All discovery methods failed: HTML https://research-center.amundi.com/: URLError <urlopen error timed out> | HTML https://www.amundi.com/globaldistributor/all-news: U"
+      "official_url_candidates": 25,
+      "tested": 7,
+      "extracted": 7,
+      "error": null
     },
     {
       "firm": "State Street",
@@ -292,7 +292,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-10-05"
@@ -329,7 +329,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-09-29"
@@ -403,7 +403,7 @@
       "excerpt_ja": "このウェブサイトは、米国居住の機関投資家のみを対象としています。個人投資家へのアクセスや配布を目的としたものではありません。 Capital Group U.S. Institutional の Web サイト (「サイト」) にアクセスするには、次の情報を読み、提供された情報を読んで理解したことを確認し、同意するボタンをクリックして同意してください。研究所の資格を満たしていることを証明する必要があります",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-11-11"
@@ -627,7 +627,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-12-14"
@@ -660,7 +660,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-05-06"
@@ -691,7 +691,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-10-21",
@@ -728,7 +728,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-10-19",
@@ -761,7 +761,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "コーポレート・レスポンシビリティに関する記事と洞察 | J.P. Morgan",
@@ -819,7 +819,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "証券サービス",
@@ -851,7 +851,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "セキュリティとレジリエンスのイニシアティブ",
@@ -883,7 +883,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "市場と経済に関する洞察 | J.P. Morgan",
@@ -1124,7 +1124,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "市場のボラティリティ：ボラティリティの高い市場における投資戦略 | Fidelity",
@@ -1208,7 +1208,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2025-12-31",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -1891,7 +1891,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-09-04",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -1930,7 +1930,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-08-14",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -1963,7 +1963,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-01-26",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -1996,7 +1996,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-03-05",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2012,7 +2012,7 @@
       "official_url": "https://research-center.amundi.com/article/2026-mid-year-outlook",
       "link_title": "Global Outlook 2026.06-Invitation-2026-Mid-Year-Outlook-Header",
       "title": "Mid-year Investment Outlook 2026",
-      "published": null,
+      "published": "2026-06-29",
       "categories": [
         "投資戦略・資金フロー",
         "債券・金利",
@@ -2023,7 +2023,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "投資戦略・資金フロー"
       ],
@@ -2040,21 +2040,22 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-19",
       "published_candidate": "2026-06-29",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "2026年中間投資見通し",
       "translation_provider": {
         "title_ja": "mymemory_public",
         "excerpt_ja": "mymemory_public"
       },
-      "excerpt_ja": "世界経済は転換点にあります。成長の減速は地域によってばらつきがあり、財政政策がより顕著な制約となりつつあることが見て取れます。一方、地政学的なショックがエネルギー価格、食料や肥料のコスト、海上輸送ルートにますます影響を及ぼすにつれ、インフレリスクが高まっています。それでも、人工知能（AI）は地域全体、そしてますます多くのセクターにおいて、強力な収益の原動力であり続けています。今後6か月間は"
+      "excerpt_ja": "世界経済は転換点にあります。成長の減速は地域によってばらつきがあり、財政政策がより顕著な制約となりつつあることが見て取れます。一方、地政学的なショックがエネルギー価格、食料や肥料のコスト、海上輸送ルートにますます影響を及ぼすにつれ、インフレリスクが高まっています。それでも、人工知能（AI）は地域全体、そしてますます多くのセクターにおいて、強力な収益の原動力であり続けています。今後6か月間は",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://research-center.amundi.com/article/global-investment-views-november-2026",
       "link_title": "Investment Views Amundi Global Investment Views",
       "title": "Global Investment Views - November 2026",
-      "published": null,
+      "published": "2026-11-09",
       "categories": [
         "マクロ経済",
         "投資戦略・資金フロー"
@@ -2064,7 +2065,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "マクロ経済",
@@ -2079,21 +2080,22 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-30",
       "published_candidate": "2026-11-09",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "グローバル投資の見通し - 2026年11月",
       "translation_provider": {
         "title_ja": "mymemory_public",
         "excerpt_ja": "mymemory_public"
       },
-      "excerpt_ja": "ここ数週間、エネルギー市場、財政余地、人工知能（AI）関連株、新興市場におけるリスクの再評価が行われています。投資家は、堅牢なバランスシート、価格決定力、構造的な供給制約へのエクスポージャーを持つ企業をますます好むようになっています。エネルギー市場では、地政学的プレミアムがより顕著に見られ、これは供給ルートの逼迫と高騰を反映しており、"
+      "excerpt_ja": "ここ数週間、エネルギー市場、財政余地、人工知能（AI）関連株、新興市場におけるリスクの再評価が行われています。投資家は、堅牢なバランスシート、価格決定力、構造的な供給制約へのエクスポージャーを持つ企業をますます好むようになっています。エネルギー市場では、地政学的プレミアムがより顕著に見られ、これは供給ルートの逼迫と高騰を反映しており、",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://research-center.amundi.com/article/cross-asset-investment-strategy-october-2026",
       "link_title": "Cross Asset Research HEADER1.png",
       "title": "Cross Asset Investment Strategy - October 2026",
-      "published": null,
+      "published": "2026-10-22",
       "categories": [
         "株式",
         "債券・金利"
@@ -2103,7 +2105,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "株式",
@@ -2118,21 +2120,22 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-12-21",
       "published_candidate": "2026-10-22",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "クロスアセット投資戦略 - 2026年10月",
       "translation_provider": {
         "title_ja": "mymemory_public",
         "excerpt_ja": "mymemory_public"
       },
-      "excerpt_ja": "米国のThe midterm elections（中間選挙）により、下院の過半数と上院の3分の1が決定されます。下院の全435議席と、上院の通常議席33議席が選挙の対象となります。現在、共和党が両院を支配しています。下院は共和党220議席に対し、民主党215議席、上院は共和党53議席、民主党45議席、そして民主党と連携する無所属議員が2議席となっています。最も多数派が入れ替わる可能性が高いのは"
+      "excerpt_ja": "米国のThe midterm elections（中間選挙）により、下院の過半数と上院の3分の1が決定されます。下院の全435議席と、上院の通常議席33議席が選挙の対象となります。現在、共和党が両院を支配しています。下院は共和党220議席に対し、民主党215議席、上院は共和党53議席、民主党45議席、そして民主党と連携する無所属議員が2議席となっています。最も多数派が入れ替わる可能性が高いのは",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://research-center.amundi.com/article/asset-class-returns-forecasts-h2-2026",
       "link_title": "Capital Market Assumptions Capital Market Assumptions 2026",
       "title": "Asset Class Returns Forecasts H2 2026",
-      "published": null,
+      "published": "2026-08-19",
       "categories": [
         "株式",
         "債券・金利"
@@ -2142,7 +2145,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "株式",
@@ -2155,23 +2158,24 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-08-19",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "資産クラスリターンの予測（2026年下半期）",
       "translation_provider": {
         "title_ja": "mymemory_public",
         "excerpt_ja": "mymemory_public"
       },
-      "excerpt_ja": "断絶の体制がさらに確固たるものとなっています。2026年のCMAでは、今後数年間を地政学的、技術的、エネルギー関連の構造的断絶が重なり合う時期として特定しました。このような環境では、インフレはより粘着性があり、財政赤字はより拡大し、マクロ経済の不確実性はより高くなります。2026年の上半期は、この見方をさらに強化しました。イラン戦争とホルムズ海峡の封鎖により、"
+      "excerpt_ja": "断絶の体制がさらに確固たるものとなっています。2026年のCMAでは、今後数年間を地政学的、技術的、エネルギー関連の構造的断絶が重なり合う時期として特定しました。このような環境では、インフレはより粘着性があり、財政赤字はより拡大し、マクロ経済の不確実性はより高くなります。2026年の上半期は、この見方をさらに強化しました。イラン戦争とホルムズ海峡の封鎖により、",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://research-center.amundi.com/article/high-rates-higher-interest-payments",
       "link_title": "High rates, higher interest payments",
       "title": "High rates, higher interest payments",
-      "published": null,
+      "published": "2026-11-16",
       "categories": [
         "債券・金利",
         "マクロ経済"
@@ -2181,7 +2185,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "債券・金利",
@@ -2196,14 +2200,15 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-22",
       "published_candidate": "2026-11-16",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "金利が高ければ、利払いも高くなる",
       "translation_provider": {
         "title_ja": "mymemory_public",
         "excerpt_ja": "mymemory_public"
       },
-      "excerpt_ja": "政府債務の高さがFRBの政策を左右するわけではありませんが、マクロ経済におけるリスクを高めることになります。金利の上昇により、すでに高い債務返済コストがさらに増大するからです。高いインフレ率と相まって、債券市場のボラティリティが続く可能性が高く、分散投資アプローチの必要性が強調されます。債券市場は、財政赤字の高さや高い債務水準などの要因に起因する高い不確実性に直面しています。"
+      "excerpt_ja": "政府債務の高さがFRBの政策を左右するわけではありませんが、マクロ経済におけるリスクを高めることになります。金利の上昇により、すでに高い債務返済コストがさらに増大するからです。高いインフレ率と相まって、債券市場のボラティリティが続く可能性が高く、分散投資アプローチの必要性が強調されます。債券市場は、財政赤字の高さや高い債務水準などの要因に起因する高い不確実性に直面しています。",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "BNP Paribas",
@@ -2369,7 +2374,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-03-04",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -2400,7 +2405,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-01-12",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2437,7 +2442,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-09-28",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2470,7 +2475,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-01-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2510,7 +2515,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-03-10",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2543,7 +2548,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-04-29",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2580,7 +2585,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "インベスコ・グローバル・トータル・リターン・ボンド・ファンドのご紹介",
@@ -2612,7 +2617,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2025-04-25",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -2633,7 +2638,7 @@
       "categories": [
         "投資戦略・資金フロー"
       ],
-      "excerpt": "Insights Asset Allocation Read actionable insights from our market strategy and global solutions teams. Where do they see the greatest opportunities in the short-, medium- and long-term? Capital market assumptions | Q3 2026 Invesco Solutions develops capital market assumptions (CMAs) that provide long-term estimates for the behaviour of major asset classes globally. 12 October 2026 Quarterly Global Asset Allocation 2026 Outlook Explore Paul Jackson’s Invesco Big Picture report, covering 2026 themes, markets and asset allocation 1 April 2026 Global Fixed Income Strategy Monthly Report | October 2026 Discover our Global Fixed Income Strategy Monthly Report, we offer an outlook for interest rates and currencies and look at which fixed income assets are favoured across a range of market environments. 9 October 2026 Q3 Alternative Opportunities report Get an in-depth outlook on private credit and equity, real assets, and hedge funds from our alts experts, including positioning and insight on valuations, fundamentals, and trends. 11 September 2026 Email Phone About Opens in a new tab Show transcript Transcript Explore all insights Asset allocation ETFs and ETCs Markets and economy Alternatives Equity Fixed income View all insights Please help us get you to the page you requested by following the steps below. I confirm that I am a Professional Client within Dubai International Financial Centre, U.A.E. and I agree and will comply with the Terms and Conditions of this site.",
+      "excerpt": "Insights Asset Allocation Read actionable insights from our market strategy and global solutions teams. Where do they see the greatest opportunities in the short-, medium- and long-term? Capital market assumptions | Q3 2026 Invesco Solutions develops capital market assumptions (CMAs) that provide long-term estimates for the behaviour of major asset classes globally. 12 October 2026 Quarterly Global Asset Allocation 2026 Outlook Explore Paul Jackson’s Invesco Big Picture report, covering 2026 themes, markets and asset allocation 1 April 2026 Global Fixed Income Strategy Monthly Report | November/December 2026 Get an analysis of important drivers of global fixed income markets, including macroeconomic trends, interest rates, currencies, and credit. 22 December 2026 Q3 Alternative Opportunities report Get an in-depth outlook on private credit and equity, real assets, and hedge funds from our alts experts, including positioning and insight on valuations, fundamentals, and trends. 11 September 2026 Email Phone About Opens in a new tab Show transcript Transcript Explore all insights Asset allocation ETFs and ETCs Markets and economy Alternatives Equity Fixed income View all insights Please help us get you to the page you requested by following the steps below. I confirm that I am a Professional Client within Dubai International Financial Centre, U.A.E. and I agree and will comply with the Terms and Conditions of this site.",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
@@ -2650,7 +2655,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "資産配分に関する洞察 | Invesco",
@@ -2667,7 +2672,7 @@
       "title": "Russia-Ukraine Crisis",
       "published": null,
       "categories": [],
-      "excerpt": "economic and geopolitical implications Russia-Ukraine crisis Read our commentary on the war in Ukraine for insights into the economics of conflict. And, how has it affected the international geopolitical order and financial markets? Markets and Economy Get paid to wait: Why income matters again Benjamin Jones Explore why income matters again for investors, and where higher yields are creating opportunities across bonds, credit and dividend-paying equities. 16 December 2026 Markets and Economy Monthly Market Roundup | Global Market Insights & Analysis Invesco Download Invesco's Monthly Market Roundup for expert analysis of global markets, including Europe, the UK, US, Asia, emerging markets and Fixed Income. 3 December 2026 Investment Outlook 2027 investment outlook: Beyond concentration Benjamin Jones We expect markets to broaden in 2027 as AI continues to evolve and opportunities expand across regions, sectors, and companies. 3 December 2026 Investment Outlook Fixed income outlook 2027: More income, greater differentiation Invesco Why income is back in fixed income, and where selectivity matters in 2027. 3 December 2026 Investment Outlook Equities outlook 2027: A broader opportunity set takes shape Invesco Equities 2027 outlook shows opportunities widening beyond AI leaders. 3 December 2026 Alternatives Private markets outlook 2027: Opportunities amid financing pressures Invesco Private markets 2027: where financing pressure creates credit and real estate opportunity 3 December 2026 ETF IG credit: an intelligent approach to enhancing returns Paul Syms Explore how the Invesco Yield Plus ETFs use intelligent indexing to target higher-yielding investment grade bonds while limiting active sector and duration risk. 1 December 2026 ETF The rise of bitcoin and why it matters ",
+      "excerpt": "economic and geopolitical implications Russia-Ukraine crisis Read our commentary on the war in Ukraine for insights into the economics of conflict. And, how has it affected the international geopolitical order and financial markets? Fixed Income Global Fixed Income Strategy Monthly Report | November/December 2026 Invesco Get an analysis of important drivers of global fixed income markets, including macroeconomic trends, interest rates, currencies, and credit. 22 December 2026 Markets and Economy Get paid to wait: Why income matters again Benjamin Jones Explore why income matters again for investors, and where higher yields are creating opportunities across bonds, credit and dividend-paying equities. 16 December 2026 Markets and Economy Monthly Market Roundup | Global Market Insights & Analysis Invesco Download Invesco's Monthly Market Roundup for expert analysis of global markets, including Europe, the UK, US, Asia, emerging markets and Fixed Income. 3 December 2026 Investment Outlook 2027 investment outlook: Beyond concentration Benjamin Jones We expect markets to broaden in 2027 as AI continues to evolve and opportunities expand across regions, sectors, and companies. 3 December 2026 Investment Outlook Fixed income outlook 2027: More income, greater differentiation Invesco Why income is back in fixed income, and where selectivity matters in 2027. 3 December 2026 Investment Outlook Equities outlook 2027: A broader opportunity set takes shape Invesco Equities 2027 outlook shows opportunities widening beyond AI leaders. 3 December 2026 Alternatives Private markets outlook 2027: Opportunities amid financing pressures Invesco Private markets 2027: where financing pressure creates credit and real estate opportunity 3 December 2026 ETF IG credit: an intelligent approach to e",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
@@ -2682,7 +2687,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "ロシア・ウクライナ危機",
@@ -2714,7 +2719,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-10-12",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -2748,7 +2753,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "ファンドバナーページ1",
@@ -2780,7 +2785,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "基金バナー ページ 2",
@@ -2812,7 +2817,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "GTA株式市場相関利回り",
@@ -2844,7 +2849,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "GTA 管理分散",
@@ -2876,7 +2881,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "GTA ベンチャーキャピタル",
@@ -3165,7 +3170,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-23",
       "published_candidate": "2025-11-24",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -3264,7 +3269,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3293,7 +3298,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3326,7 +3331,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3359,7 +3364,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3388,7 +3393,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3417,7 +3422,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3450,7 +3455,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-10-19",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -3480,7 +3485,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-10-12",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -3510,7 +3515,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-03-03",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -3612,7 +3617,7 @@
       "official_url": "https://www.schroders.com/en-ca/qu/professional/insights/outlook-2026-robust-earnings-and-ongoing-investment-in-new-technologies-may-continue-to-support-global-equities/",
       "link_title": "Outlook 2026 Robust Earnings And Ongoing Investment In New Technologies May Continue To Support Global Equities",
       "title": "Outlook 2026: Robust earnings and ongoing investment in new technologies may continue to support global equities",
-      "published": null,
+      "published": "2025-11-24",
       "categories": [
         "株式"
       ],
@@ -3621,7 +3626,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "株式"
       ],
@@ -3638,15 +3643,16 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-12-18",
       "published_candidate": "2025-11-24",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "article_jsonld"
     },
     {
       "firm": "Schroders",
       "official_url": "https://www.schroders.com/en-ca/qu/professional/insights/outlook-2025-private-markets/",
       "link_title": "Outlook 2025 Private Markets",
       "title": "Private Markets Outlook 2025: An attractive vintage year awaits",
-      "published": null,
+      "published": "2024-12-02",
       "categories": [
         "投資戦略・資金フロー"
       ],
@@ -3655,7 +3661,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "投資戦略・資金フロー"
@@ -3669,21 +3675,22 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-12-18",
       "published_candidate": "2024-12-02",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "2025 年のプライベート マーケットの見通し: 魅力的なヴィンテージの年が待っています",
       "translation_provider": {
         "title_ja": "google_public",
         "excerpt_ja": "google_public"
       },
-      "excerpt_ja": "プライベートマーケットの資産クラスは、収益と収益の向上、ポートフォリオの回復力の向上、主要な世界的メガテーマへの差別化されたアクセスの可能性を提供し続けており、2025 年は投資にとって強力なヴィンテージとなりつつあります。当社は、2025 年が新たな民間市場への投資にとって魅力的な環境になると予想しており、民間市場に関連するサイクルとして収益と収入の両方を生み出す可能性を提供します。"
+      "excerpt_ja": "プライベートマーケットの資産クラスは、収益と収益の向上、ポートフォリオの回復力の向上、主要な世界的メガテーマへの差別化されたアクセスの可能性を提供し続けており、2025 年は投資にとって強力なヴィンテージとなりつつあります。当社は、2025 年が新たな民間市場への投資にとって魅力的な環境になると予想しており、民間市場に関連するサイクルとして収益と収入の両方を生み出す可能性を提供します。",
+      "publication_date_evidence": "article_jsonld"
     },
     {
       "firm": "Schroders",
       "official_url": "https://www.schroders.com/en-ca/qu/professional/insights/outlook-2025-equities/",
       "link_title": "Outlook 2025 Equities",
       "title": "Outlook 2025: Equities",
-      "published": null,
+      "published": "2024-12-02",
       "categories": [
         "株式"
       ],
@@ -3692,7 +3699,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "株式"
       ],
@@ -3704,23 +3711,24 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "published_candidate": "2024-12-02",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "2025 年の見通し: 株式",
       "translation_provider": {
         "title_ja": "google_public",
         "excerpt_ja": "google_public"
       },
-      "excerpt_ja": "アレックス・テダーとトム・ウィルソンは、市場環境の進化に合わせて注目しているセクター、国、テーマを探りながら、来年の株式収益の機会を検討します。本稿執筆時点で、S&P 500指数は年初から米ドルベースで25％上昇し、MSCIオールカントリーワールド指数は18％上昇している（トータルリターン、2024年11月20日終値まで、出典：ファクトセット）。どう見ても素晴らしいリターン、そして"
+      "excerpt_ja": "アレックス・テダーとトム・ウィルソンは、市場環境の進化に合わせて注目しているセクター、国、テーマを探りながら、来年の株式収益の機会を検討します。本稿執筆時点で、S&P 500指数は年初から米ドルベースで25％上昇し、MSCIオールカントリーワールド指数は18％上昇している（トータルリターン、2024年11月20日終値まで、出典：ファクトセット）。どう見ても素晴らしいリターン、そして",
+      "publication_date_evidence": "article_jsonld"
     },
     {
       "firm": "Amundi",
       "official_url": "https://research-center.amundi.com/article/great-mid-term-rotation",
       "link_title": "Weekly Market Directions 9/11/2026 The great mid-term rotation Over the past few weeks, we have seen a rotation away from US tech due to scrutiny of the massive capex and results of the US mid terms. More",
       "title": "The great mid-term rotation",
-      "published": null,
+      "published": "2026-11-09",
       "categories": [
         "AI・半導体",
         "その他の産業テーマ"
@@ -3730,7 +3738,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "AI・半導体",
@@ -3745,28 +3753,29 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-19",
       "published_candidate": "2026-11-09",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "素晴らしい中期ローテーション",
       "translation_provider": {
         "title_ja": "google_public",
         "excerpt_ja": "google_public"
       },
-      "excerpt_ja": "米国中間選挙の結果と企業の巨額の設備投資に対する投資家の厳しい監視によって促進された強力なローテーションは、地域やセクターを超えて AI テーマ以外にも多様化する必要性を思い出させます。過去数週間にわたり、巨額の設備投資と米国の中期決算の精査により、米国のテクノロジー離れが見られました。対照的に、世界の防衛セクターとインドなどの一部の地域は増加を記録した"
+      "excerpt_ja": "米国中間選挙の結果と企業の巨額の設備投資に対する投資家の厳しい監視によって促進された強力なローテーションは、地域やセクターを超えて AI テーマ以外にも多様化する必要性を思い出させます。過去数週間にわたり、巨額の設備投資と米国の中期決算の精査により、米国のテクノロジー離れが見られました。対照的に、世界の防衛セクターとインドなどの一部の地域は増加を記録した",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://www.amundi.com/globaldistributor/article/high-rates-higher-interest-payments",
       "link_title": "Weekly Market Directions 16.11.2026 16/11/2026 | Weekly Market Directions High rates, higher interest payments High rates, higher interest payments More",
       "title": "High rates, higher interest payments",
-      "published": null,
+      "published": "2026-11-16",
       "categories": [],
       "excerpt": "While high government debt does not dictate Fed policy, it does raise the macro stakes, with higher interest rates compounding already elevated debt-servicing costs. Combined with high inflation, this means volatility in bond markets is likely to persist, underscoring the need for a diversified approach. Unless otherwise stated, all information contained in this document is from Amundi Asset Management S.A.S. and is as of 16 November 2026. Diversification does not guarantee a profit or protect against a loss. The views expressed regarding market and economic trends are those of the author and not necessarily Amundi Asset Management S.A.S. and are subject to change at any time based on market and other conditions, and there can be no assurance that countries, markets or sectors will perform as expected. These views should not be relied upon as investment advice, a security recommendation, or as an indication of trading for any Amundi product. This material does not constitute an offer or solicitation to buy or sell any security, fund units or services. Investment involves risks, including market, political, liquidity and currency risks. Past performance is not a guarantee or indicative of future results. To provide you with the most relevant information, we have developed an interface to present the full range of products available for your investor profile and country of residence Visit this website if you offer professional investment advice as a financial planner, a private banker or a wealth manager or, if you are a fund selector or a portfolio manager The information contained in the Website is solely intended for Professional Clients (as defined in EU Directive 2004/39/EC). If you are not “professional”, you are asked to leave this page and to navigate to the www.a",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [],
       "translation_errors": {
@@ -3778,14 +3787,15 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-19",
       "published_candidate": "2026-11-16",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "高金利、高額な利息支払い",
       "translation_provider": {
         "title_ja": "google_public",
         "excerpt_ja": "google_public"
       },
-      "excerpt_ja": "政府債務の高さがFRBの政策を左右するわけではないが、金利上昇によりすでに高騰している債務返済コストがさらに悪化するため、マクロ的なリスクは増大する。これは高インフレと相まって、債券市場のボラティリティが今後も続く可能性が高く、多様なアプローチの必要性を浮き彫りにしています。特に明記されていない限り、この文書に含まれるすべての情報は Amundi Asset Management S.A.S からのものです。そしてそれは"
+      "excerpt_ja": "政府債務の高さがFRBの政策を左右するわけではないが、金利上昇によりすでに高騰している債務返済コストがさらに悪化するため、マクロ的なリスクは増大する。これは高インフレと相まって、債券市場のボラティリティが今後も続く可能性が高く、多様なアプローチの必要性を浮き彫りにしています。特に明記されていない限り、この文書に含まれるすべての情報は Amundi Asset Management S.A.S からのものです。そしてそれは",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "State Street",
@@ -3813,7 +3823,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2025-02-28",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -3852,7 +3862,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-06-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -3892,7 +3902,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3958,7 +3968,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-11-09",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -3989,7 +3999,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-11-02",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -4024,7 +4034,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-10-26",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -4195,7 +4205,7 @@
       "official_url": "https://research-center.amundi.com/article/2027-investment-outlook",
       "link_title": "Global Outlook Outlook 2027 Header",
       "title": "2027 Investment Outlook",
-      "published": null,
+      "published": "2026-11-19",
       "categories": [
         "投資戦略・資金フロー",
         "株式",
@@ -4206,7 +4216,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "投資戦略・資金フロー"
       ],
@@ -4224,17 +4234,18 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-11-19",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://research-center.amundi.com/article/ai-2027-greater-scrutiny-returns",
       "link_title": "AI in 2027 19/11/2026 Equity AI in 2027: greater scrutiny on returns AI has absorbed a disproportionate share of global capital and investor attention. Now, who captures the returns? More",
       "title": "AI in 2027: greater scrutiny on returns",
-      "published": null,
+      "published": "2026-11-19",
       "categories": [
         "AI・半導体"
       ],
@@ -4243,7 +4254,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "AI・半導体"
       ],
@@ -4260,15 +4271,16 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-22",
       "published_candidate": "2026-11-19",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://www.amundi.com/globaldistributor/article/2027-investment-outlook-price-power",
       "link_title": "2027 Amundi investment outlook 19/11/2027 2027 Investment Outlook: \"The Price of Power\" More",
       "title": "2027 Investment Outlook: \"The Price of Power\"",
-      "published": null,
+      "published": "2026-11-19",
       "categories": [
         "投資戦略・資金フロー",
         "その他の産業テーマ"
@@ -4278,7 +4290,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "投資戦略・資金フロー"
       ],
@@ -4297,8 +4309,9 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-19",
       "published_candidate": "2026-11-19",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Capital Group",
@@ -4332,7 +4345,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-20",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -4439,7 +4452,7 @@
       "official_url": "https://www.amundi.com/globaldistributor/article/2027-outlook-price-power",
       "link_title": "2027 Amundi investment outlook 19/11/2026 2027 Outlook: \"The Price of Power\" More",
       "title": "2027 Outlook: \"The Price of Power\"",
-      "published": null,
+      "published": "2026-11-19",
       "categories": [
         "投資戦略・資金フロー",
         "その他の産業テーマ"
@@ -4449,7 +4462,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "投資戦略・資金フロー",
@@ -4467,8 +4480,9 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-26",
       "published_candidate": "2026-11-19",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Morgan Stanley",
@@ -4564,7 +4578,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -4631,7 +4645,7 @@
       "official_url": "https://research-center.amundi.com/article/reality-check-artificial-intelligence",
       "link_title": "A reality check on artificial intelligence",
       "title": "A reality check on artificial intelligence",
-      "published": null,
+      "published": "2026-11-23",
       "categories": [
         "AI・半導体",
         "株式"
@@ -4641,7 +4655,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "AI・半導体"
       ],
@@ -4660,15 +4674,16 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-29",
       "published_candidate": "2026-11-23",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://www.amundi.com/globaldistributor/article/reality-check-artificial-intelligence",
       "link_title": "Weekly Market Directions 23.11.2026 23/11/2026 | Weekly Market Directions A reality check on Artificial Intelligence More",
       "title": "A reality check on Artificial Intelligence",
-      "published": null,
+      "published": "2026-11-23",
       "categories": [
         "AI・半導体"
       ],
@@ -4677,7 +4692,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "AI・半導体"
       ],
@@ -4694,8 +4709,9 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-29",
       "published_candidate": "2026-11-23",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Goldman Sachs",
@@ -4898,7 +4914,7 @@
       "official_url": "https://www.amundi.com/globaldistributor/article/amundi-funds-global-equity-video",
       "link_title": "Seek breadth, avoid concentration in equities 27/11/2026 | Convictions Amundi Funds Global Equity video More",
       "title": "Amundi Funds Global Equity video",
-      "published": null,
+      "published": "2026-11-27",
       "categories": [
         "株式"
       ],
@@ -4907,7 +4923,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [
         "株式"
       ],
@@ -4921,14 +4937,15 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-12-02",
       "published_candidate": "2026-11-27",
-      "publication_date_status": "unknown",
+      "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
       "title_ja": "アムンディ・ファンドのグローバル株式ビデオ",
       "translation_provider": {
         "title_ja": "google_public",
         "excerpt_ja": "google_public"
       },
-      "excerpt_ja": "評価額と成長見通しは地域によって大きく異なるため、投資家にとっては幅広い機会が生まれます。国内市場の外に目を向けることで、新たな潜在的なアルファ源を特定し、多様化を強化することができます。アムンディは、長年にわたるアクティブな運用経験と広範な世界的知識を通じて、投資家がこれらの機会を獲得できるよう支援する有利な立場にあります。 vi についてさらに詳しく知るには"
+      "excerpt_ja": "評価額と成長見通しは地域によって大きく異なるため、投資家にとっては幅広い機会が生まれます。国内市場の外に目を向けることで、新たな潜在的なアルファ源を特定し、多様化を強化することができます。アムンディは、長年にわたるアクティブな運用経験と広範な世界的知識を通じて、投資家がこれらの機会を獲得できるよう支援する有利な立場にあります。 vi についてさらに詳しく知るには",
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Invesco",
@@ -4952,7 +4969,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-27",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-11-26",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -4998,7 +5015,7 @@
       "official_url": "https://research-center.amundi.com/article/patience-volatile-markets",
       "link_title": "Patience in volatile markets",
       "title": "Patience in volatile markets",
-      "published": null,
+      "published": "2026-11-30",
       "categories": [
         "債券・金利",
         "AI・半導体"
@@ -5008,7 +5025,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "債券・金利",
@@ -5026,22 +5043,23 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-12-06",
       "published_candidate": "2026-11-30",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Amundi",
       "official_url": "https://www.amundi.com/globaldistributor/article/patience-volatile-markets",
       "link_title": "Weekly Market Directions 30.11.2026 30/11/2026 | Weekly Market Directions Patience in volatile markets More",
       "title": "Patience in volatile markets",
-      "published": null,
+      "published": "2026-11-30",
       "categories": [],
       "excerpt": "During periods of exceptional market volatility, such as the one we are currently experiencing, patience often pays off. While it is important to assess the drivers of volatility, it is equally important to stay focused on fundamentals and remain true to long-term convictions. Unless otherwise stated, all information contained in this document is from Amundi Asset Management S.A.S. and is as of 30 November 2026. Diversification does not guarantee a profit or protect against a loss. The views expressed regarding market and economic trends are those of the author and not necessarily Amundi Asset Management S.A.S. and are subject to change at any time based on market and other conditions, and there can be no assurance that countries, markets or sectors will perform as expected. These views should not be relied upon as investment advice, a security recommendation, or as an indication of trading for any Amundi product. This material does not constitute an offer or solicitation to buy or sell any security, fund units or services. Investment involves risks, including market, political, liquidity and currency risks. Past performance is not a guarantee or indicative of future results. To provide you with the most relevant information, we have developed an interface to present the full range of products available for your investor profile and country of residence Visit this website if you offer professional investment advice as a financial planner, a private banker or a wealth manager or, if you are a fund selector or a portfolio manager The information contained in the Website is solely intended for Professional Clients (as defined in EU Directive 2004/39/EC). If you are not “professional”, you are asked to leave this page and to navigate to the www.amundi.com website and choose",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [],
       "translation_errors": {},
@@ -5056,8 +5074,9 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-12-04",
       "published_candidate": "2026-11-30",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "BNP Paribas",
@@ -5097,7 +5116,7 @@
       "official_url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
       "link_title": "Investment Views Amundi Global Investment Views",
       "title": "Global Investment Views - December 2026",
-      "published": null,
+      "published": "2026-12-01",
       "categories": [
         "マクロ経済",
         "AI・半導体"
@@ -5107,7 +5126,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "unknown",
+      "date_status": "publisher_declared_unverified",
       "primary_categories": [],
       "secondary_categories": [
         "マクロ経済",
@@ -5123,10 +5142,11 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-02",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-12-01",
-      "publication_date_status": "unknown",
-      "is_verified_new": false
+      "publication_date_status": "publisher_declared_unverified",
+      "is_verified_new": false,
+      "publication_date_evidence": "html_meta"
     },
     {
       "firm": "Goldman Sachs",
@@ -5288,7 +5308,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-04",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-10-27",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5325,7 +5345,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-04",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-04-21",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5389,7 +5409,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-07",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-12-02",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5423,7 +5443,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-07",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-11-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5601,7 +5621,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-09",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5846,7 +5866,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-14",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-12-14",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -5886,7 +5906,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5922,7 +5942,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5958,7 +5978,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5987,7 +6007,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -6010,39 +6030,239 @@
         "title_ja": "google_public:HTTP_429;mymemory_public:HTTP_429",
         "excerpt_ja": "google_public:HTTP_429;mymemory_public:HTTP_429"
       },
-      "japanese_status": "not_translated",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-22",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "published_candidate": "2026-12-14",
+      "publication_date_status": "unknown",
+      "is_verified_new": false,
+      "title_ja": "インサイトと見通し：フィデリティ・マーケット・シグナル・ウィークリー",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "フィデリティ・インスティテューショナル（FI）のキャピタル・マーケット・ストラテジー・グループによる新しい週次インサイトをご紹介します。最新の市場動向、経済の動き、投資判断に影響を及ぼす主要な要因について取り上げ、皆さまやクライアントが自信を持って市場をナビゲートできるようサポートします。人工知能（AI）への資金供給の逼迫は解消されたのでしょうか？そうではないかもしれません。テクノロジーへの投資が、最近の投資の大きな部分を占めているからです。"
+    },
+    {
+      "firm": "Goldman Sachs",
+      "official_url": "https://www.goldmansachs.com/insights/the-markets/oil-gold-and-copper-the-impact-of-geopolitics-and-ai",
+      "link_title": "hero-card-gridThe MarketsOil, Gold, and Copper: The Impact of Geopolitics and AIPodcast|Dec 18, 2026",
+      "title": "Oil, Gold, and Copper: The Impact of Geopolitics and AI",
+      "published": null,
+      "categories": [
+        "AI・半導体",
+        "株式"
+      ],
+      "excerpt": "Analysis and forecasts on global economies and markets for the year ahead from economists and strategists across Goldman Sachs. Oil price risks may skew to the upside going into 2027 having sold off materially after US midterm elections, says Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading in Goldman Sachs FICC and Equities. On the Markets podcast, she notes that prices for refined oil products may normalize at a higher level due to pressure on refinery capacity. Kiernan also discusses how geopolitics and artificial intelligence are driving the markets for natural gas, gold, copper, and US power. Chris Hussey: This is The Markets. I'm Chris Hussey, and today is Wednesday, December 16th. And I'm here on the Goldman Sachs trading floor with Sarah Kiernan, who is co-head of Global Commodity Sales and Structured Finance Trading within FICC and Equities. And today, we're going to talk about the entire commodities complex. Chris Hussey: All right. Let's walk through oil first, cause we're going to go all the way down all the whole commodity complex, but let's start with oil. It's been an interesting year. We were not anticipating a protracted US-Iran war. Oil spiked, now oi ha's come back down. What's going on? How is positioning in the oil complex? Sarah Kiernan: Yeah, so I mean, I think going into the year, in every year, one of the stress tests that you'll always run is what happens if the Strait of Hormuz closes. And I think two things. One, no one ever thought that it could stay functionally closed for as long as it stayed closed, and two, if that did happen, the fact that prices really topped out in the $120s and didn't get much, much higher was also quite surprising.",
+      "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
+      "page_type": "article_candidate",
+      "market_relevance": "Needs human review",
+      "error": null,
+      "date_status": "unverified",
+      "primary_categories": [
+        "AI・半導体"
+      ],
+      "secondary_categories": [
+        "株式"
+      ],
+      "translation_errors": {},
+      "title_ja": "石油、金、銅：地政学とAIの影響",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "ゴールドマン・サックスのエコノミストとストラテジストによる、来年の世界経済と市場に関する分析と予測。ゴールドマン・サックスFICC＆エクイティーズのグローバルコモディティセールスおよびグローバルコモディティファイナンス＆ストラクチャードトレーディングの共同責任者であるサラ・キアナン氏は、原油価格のリスクは、米国の中間選挙後に大幅に売り込まれた後、2027年にかけて上昇方向に傾く可能性があると述べています。Marketsポッドキャストで、彼女は次のように述べています。",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
+      "first_seen": "2026-12-23",
+      "first_seen_status": "recorded_by_gmi",
+      "last_seen": "2026-12-23",
+      "published_candidate": "2026-12-18",
+      "publication_date_status": "unknown",
+      "is_verified_new": false
+    },
+    {
+      "firm": "Goldman Sachs",
+      "official_url": "https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow",
+      "link_title": "hero-card-gridArtificial IntelligenceHow Fast Will Power Capacity for US Data Centers Grow?Dec 17, 2026",
+      "title": "How Fast Will Power Capacity for US Data Centers Grow?",
+      "published": null,
+      "categories": [],
+      "excerpt": "Analysis and forecasts on global economies and markets for the year ahead from economists and strategists across Goldman Sachs. The growth in power capacity for US data centers will likely accelerate in the coming years amid the technology industry’s buildout of infrastructure for artificial intelligence (AI), according to estimates based on project-level data. Goldman Sachs Research expects more data centers to come online, and they are also getting larger and have higher power density. US data center power capacity has expanded by 12 gigawatts (GW) in 2026 through August (from a year earlier). That implies an increase in data center power demand of 9 GW, more than double the annual average growth in 2022-2025. This also accounts for more than a third of total US power demand growth (as of August), write Goldman Sachs Research commodities analysts Hongcen Wei, Daan Struyven, and Samantha Dart in a report. Goldman Sachs Research adjusted project-level data by the historically observed “haircut” between proposed and realized data center projects. This analysis suggests US power capacity for data centers might rise to 92 GW (previously estimated at 90 GW) by the end of next year. This implies growth of 28 GW (44%) by December 2027 from a year earlier. Some 52 GW of extra annual capacity is likely to come online in 2028, given current development schedules and assuming that the pace of delays and cancellations follows its historical pattern. \"Our estimates point to a significant and sustained acceleration in the next two years,\" write Wei, Struyven, and Dart.",
+      "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
+      "page_type": "article_candidate",
+      "market_relevance": "Needs human review",
+      "error": null,
+      "date_status": "unverified",
+      "primary_categories": [],
+      "secondary_categories": [],
+      "translation_errors": {},
+      "title_ja": "米国のデータセンターの電力容量はどのくらいの速さで増加するでしょうか？",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "ゴールドマン・サックスのエコノミストとストラテジストによる、来年の世界経済と市場に関する分析と予測。プロジェクトレベルのデータに基づく推定によると、テクノロジー業界が人工知能（AI）向けインフラを整備する中で、米国のデータセンターの電力容量の増加は今後数年間で加速する可能性が高い。ゴールドマン・サックス・リサーチは、さらに多くのデータセンターが建設されると予想しています。",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
+      "first_seen": "2026-12-23",
+      "first_seen_status": "recorded_by_gmi",
+      "last_seen": "2026-12-23",
+      "published_candidate": "2026-12-17",
+      "publication_date_status": "unknown",
+      "is_verified_new": false
+    },
+    {
+      "firm": "Goldman Sachs",
+      "official_url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/finding-balance-and-opportunity-in-a-more-demanding-market",
+      "link_title": "hero-card-gridExchangesFinding Balance and Opportunity in a More Demanding MarketPodcast|Dec 15, 2026",
+      "title": "Finding Balance and Opportunity in a More Demanding Market",
+      "published": null,
+      "categories": [],
+      "excerpt": "Analysis and forecasts on global economies and markets for the year ahead from economists and strategists across Goldman Sachs. Investors will have to continue navigating a more demanding market environment in 2027 but the economic expansion should continue and may offer opportunities, say Christian Mueller-Glissmann of Goldman Sachs Research and Alexandra Wilson-Elizondo of Goldman Sachs Asset Management on the Exchanges podcast. Allison Nathan: AI spending has powered the economy and the stock market this year, despite some recent wobbles. Energy shocks have pushed prices higher, and the 10-year U.S. Treasury yield is now above 5%. And Goldman Sachs Research expects economic and corporate profit growth to peak in 2027. So, for anyone saving or investing for retirement, how do you build a portfolio as the good times level off? I'm Allison Nathan, and this is Goldman Sachs Exchanges. Joining me are Christian Mueller-Glissmann, head of asset allocation in Goldman Sachs Research, and Alexandra Wilson-Elizondo, global head of Multi-Asset Solutions in Goldman Sachs Asset Management.",
+      "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
+      "page_type": "article_candidate",
+      "market_relevance": "Needs human review",
+      "error": null,
+      "date_status": "unverified",
+      "primary_categories": [],
+      "secondary_categories": [],
+      "translation_errors": {},
+      "title_ja": "より厳しい市場においてバランスと機会を見出す",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "ゴールドマン・サックスのエコノミストとストラテジストによる、来年の世界経済と市場に関する分析と予測。2027年も投資家はより厳しい市場環境を乗り越えていかなければなりませんが、経済拡大は継続し、機会をもたらす可能性があると、ゴールドマン・サックス・リサーチのクリスチャン・ミュラー＝グリスマン氏とゴールドマン・サックス・アセット・マネジメントのアレクサンドラ・ウィルソン＝エリゾンド氏がExchで述べています。",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
+      "first_seen": "2026-12-23",
+      "first_seen_status": "recorded_by_gmi",
+      "last_seen": "2026-12-23",
+      "published_candidate": "2026-12-15",
+      "publication_date_status": "unknown",
+      "is_verified_new": false
+    },
+    {
+      "firm": "Amundi",
+      "official_url": "https://research-center.amundi.com/article/cross-asset-investment-strategy-december-2026",
+      "link_title": "Cross Asset Research Gold beyond the pullback",
+      "title": "Cross Asset Investment Strategy - December 2026",
+      "published": null,
+      "categories": [
+        "為替"
+      ],
+      "excerpt": "The recent correction in gold appears to be driven more by short-term macro factors than by a meaningful deterioration in investor appetite over the medium to long term. In particular, the move has been largely shaped by the repricing of Federal Reserve policy expectations, with markets now discounting an overall hiking cycle of around 100 basis points. Historically, rising-rate cycles tend to weigh on non-yielding assets such as gold, especially when accompanied by a stronger US dollar, which has also contributed to the recent pullback in the metal. We opened the year with a broadening story. Investors were moving away from the AI mega-caps towards the rest of the S&P 500, and emerging markets were back in demand. In the first quarter, gold hit record highs, as geopolitics from Greenland to Venezuela and questions over Fed independence added to the case for havens. That was diversification driven by breadth and demand for real assets. The Amundi Research Center publishes our thought leadership, investment convictions, and market strategies and brings the best academic research to our clients. This part of our website is for the attention of Professional1 Investors, Intermediaries marketing to non-U.S. persons2, and Institutional Investors. In the European Union, it is not for non-professional investors as defined by MIFID or in each local regulation for the general public. This website is solely for information purposes. This website does not constitute an offer to sell, a solicitation of an offer to buy, or a recommendation of any security or any other product or service. Any securities, products, or services referenced may not be registered for sale with the relevant authority in your jurisdiction and may not be regulated or supervised by any governmental or similar ",
+      "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
+      "page_type": "article_candidate",
+      "market_relevance": "Needs human review",
+      "error": null,
+      "date_status": "unverified",
+      "primary_categories": [],
+      "secondary_categories": [
+        "為替"
+      ],
+      "translation_errors": {},
+      "title_ja": "クロスアセット投資戦略 - 2026年12月",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "最近の金価格の下落は、中長期的な投資家の意欲が著しく低下したことよりも、むしろ短期的なマクロ要因に起因しているようです。特に、この動きは主に米連邦準備制度理事会（FRB）の政策に対する見通しの再評価によって形成されており、市場は現在、全体で約100ベーシスポイントの利上げサイクルを織り込みつつあります。歴史的に見て、利上げ局面は非利回り資産に重くのしかかる傾向があります。",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
+      "first_seen": "2026-12-23",
+      "first_seen_status": "recorded_by_gmi",
+      "last_seen": "2026-12-23",
+      "published_candidate": "2026-12-21",
+      "publication_date_status": "unknown",
+      "is_verified_new": false
+    },
+    {
+      "firm": "Amundi",
+      "official_url": "https://research-center.amundi.com/article/dovish-hike-ecb",
+      "link_title": "A dovish hike from the ECB",
+      "title": "A dovish hike from the ECB",
+      "published": null,
+      "categories": [],
+      "excerpt": "Global central banks are in the last mile of monetary tightening, with policy rates near peak for most. Gradual disinflation remains our base case, contingent on second-round inflation effects and energy prices. The ECB and the BoJ raised rates last week by 25 bp (to 2.75% and 1.5%, respectively), while the BoE stayed on hold, with the policy rate at 4%. The ECB delivered a dovish hike. It has confirmed a data-dependent, meeting-by-meeting approach. Despite the upside revisions to its projections, the bank has emphasised the downside risks to growth, while upside risks to inflation are now perceived as more balanced. BoJ Governor Ueda said that policy changes will be considered at every meeting. The BoE adopted a hawkish hold. The bank affirmed that the evidence since its November move did not justify a back-to-back increase, though a further rise in February 2027 remains possible. It revised down its peak inflation forecast on lower oil prices, while stressing the need to monitor economic slack and wage growth for signs of broadening inflation and second-round effects. Looking ahead, we expect central banks to remain attentive to inflation, as progress towards target could be slow. Overall, we see policy rates near their peak for most major central banks, with disinflation dependent on energy prices, second round effects of inflation and wage growth. US, Japanese and emerging-market shares rose, supported by a rally in tech stocks, while European shares where little changed on concern that a weaker global economy could weigh on companies across the region. Government bond yields edged higher, particularly at the long end, while oil rose and gold fell. The dollar firmed against the euro, and the yen stayed weak despite the Japan’s rate rise. 1. Source: Bloomberg, data a",
+      "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
+      "page_type": "article_candidate",
+      "market_relevance": "Needs human review",
+      "error": null,
+      "date_status": "unverified",
+      "primary_categories": [],
+      "secondary_categories": [],
+      "translation_errors": {},
+      "title_ja": "ECBによるハト派的な利上げ",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "世界の各国中央銀行は金融引き締めの最終段階にあり、ほとんどの国で政策金利はピークに近い水準となっています。段階的なインフレ率低下が当社のベースケースであり、これは二次的なインフレ効果とエネルギー価格に左右されます。ECBと日銀は先週、政策金利を25ベーシスポイント引き上げ（それぞれ2.75%と1.5%に）、一方イングランド銀行は政策金利を4%のまま据え置きました。ECBはハト派的な利上げを行いました。データ依存であることを確認しました。",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
+      "first_seen": "2026-12-23",
+      "first_seen_status": "recorded_by_gmi",
+      "last_seen": "2026-12-23",
+      "published_candidate": "2026-12-21",
+      "publication_date_status": "unknown",
+      "is_verified_new": false
+    },
+    {
+      "firm": "Amundi",
+      "official_url": "https://www.amundi.com/globaldistributor/article/dovish-hike-ecb",
+      "link_title": "Amundi Weekly Market Directions 21.12.2026 21/12/2026 | Weekly Market Directions A dovish hike from the ECB More",
+      "title": "A dovish hike from the ECB",
+      "published": null,
+      "categories": [
+        "投資戦略・資金フロー"
+      ],
+      "excerpt": "Global central banks are in the last mile of monetary tightening, with policy rates near peak for most. Gradual disinflation remains our base case, contingent on second-round inflation effects and energy prices. Unless otherwise stated, all information contained in this document is from Amundi Asset Management S.A.S. and is as of 21 December 2026. Diversification does not guarantee a profit or protect against a loss. The views expressed regarding market and economic trends are those of the author and not necessarily Amundi Asset Management S.A.S. and are subject to change at any time based on market and other conditions, and there can be no assurance that countries, markets or sectors will perform as expected. These views should not be relied upon as investment advice, a security recommendation, or as an indication of trading for any Amundi product. This material does not constitute an offer or solicitation to buy or sell any security, fund units or services. Investment involves risks, including market, political, liquidity and currency risks. Past performance is not a guarantee or indicative of future results. To provide you with the most relevant information, we have developed an interface to present the full range of products available for your investor profile and country of residence Visit this website if you offer professional investment advice as a financial planner, a private banker or a wealth manager or, if you are a fund selector or a portfolio manager The information contained in the Website is solely intended for Professional Clients (as defined in EU Directive 2004/39/EC). If you are not “professional”, you are asked to leave this page and to navigate to the www.amundi.com website and choose another selection.",
+      "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
+      "page_type": "article_candidate",
+      "market_relevance": "Needs human review",
+      "error": null,
+      "date_status": "unverified",
+      "primary_categories": [],
+      "secondary_categories": [
+        "投資戦略・資金フロー"
+      ],
+      "translation_errors": {},
+      "title_ja": "ECBによるハト派的な利上げ",
+      "translation_provider": {
+        "title_ja": "mymemory_public",
+        "excerpt_ja": "mymemory_public"
+      },
+      "excerpt_ja": "世界の各中央銀行は金融引き締めの最終段階にあり、ほとんどの国で政策金利はピークに近い水準にあります。二次的なインフレ効果とエネルギー価格次第ではありますが、緩やかなデフレが当社のベースケースであり続けています。特に明記されていない限り、本書に記載されているすべての情報は、Amundi Asset Management S.A.S.によるものであり、2026年12月21日時点のものです。分散投資は利益を保証するものではなく、損失から保護するものでもありません。",
+      "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
+      "first_seen": "2026-12-23",
+      "first_seen_status": "recorded_by_gmi",
+      "last_seen": "2026-12-23",
+      "published_candidate": "2026-12-21",
       "publication_date_status": "unknown",
       "is_verified_new": false
     }
   ],
   "archive_enabled": true,
-  "archive_count": 176,
+  "archive_count": 182,
   "archive_quality": {
-    "previous_unique": 175,
-    "new_unique": 1,
-    "current_unique": 65,
+    "previous_unique": 176,
+    "new_unique": 6,
+    "current_unique": 73,
     "duplicate_urls_previous": 0,
     "duplicate_urls_current": 0,
-    "total_unique": 176,
+    "total_unique": 182,
     "published_dates_verified": 0,
-    "translation_available": 151,
-    "published_dates_declared_unverified": 27
+    "translation_available": 158,
+    "published_dates_declared_unverified": 47
   },
   "archive_note": "first_seen is a GMI tracking date, never a publication date. Unverified dates remain published_candidate, never displayed as confirmed. Excerpts are partial and machine translations are not full-article summaries.",
   "date_verification": {
     "examined": 150,
     "verified": 0,
-    "publisher_declared_unverified": 27,
-    "unknown": 123,
+    "publisher_declared_unverified": 47,
+    "unknown": 103,
     "unverified_reasons": {
-      "no_publication_metadata": 87,
-      "fetch_HTTPError": 9,
-      "fetch_URLError": 17,
-      "cross_host_redirect": 10
+      "no_publication_metadata": 90,
+      "fetch_HTTPError": 12,
+      "too_large": 1
     },
     "method": "Publisher page metadata: matching HTML meta + article JSON-LD = crosschecked; single source = publisher-declared, unverified; conflicting/missing = unknown"
   }
