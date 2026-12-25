@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:54:43.040351+00:00",
+  "updated": "2026-12-25T02:45:14.854156+00:00",
   "pilot": true,
   "method": "v9: broad-market; bounded dual-provider machine translation; excerpts not summaries; dates unverified; no stance inferred",
   "stats": [
@@ -47,10 +47,10 @@
     },
     {
       "firm": "Vanguard",
-      "official_url_candidates": 95,
-      "tested": 7,
-      "extracted": 7,
-      "error": null
+      "official_url_candidates": 0,
+      "tested": 0,
+      "extracted": 0,
+      "error": "RuntimeError: All discovery methods failed: HTML https://investor.vanguard.com/resources-education/news-perspectives: HTTPError HTTP Error 403: Forbidden | HTML https://investor.va"
     },
     {
       "firm": "Fidelity",
@@ -71,7 +71,7 @@
       "official_url_candidates": 0,
       "tested": 0,
       "extracted": 0,
-      "error": null
+      "error": "RuntimeError: All discovery methods failed: HTML https://economic-research.bnpparibas.com/Thematics/Artificial-intelligence/en-US: HTTPError HTTP Error 403: Forbidden | HTML https:"
     },
     {
       "firm": "Schroders",
@@ -292,7 +292,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-10-05"
@@ -329,7 +329,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-09-29"
@@ -403,7 +403,7 @@
       "excerpt_ja": "このウェブサイトは、米国居住の機関投資家のみを対象としています。個人投資家へのアクセスや配布を目的としたものではありません。 Capital Group U.S. Institutional の Web サイト (「サイト」) にアクセスするには、次の情報を読み、提供された情報を読んで理解したことを確認し、同意するボタンをクリックして同意してください。研究所の資格を満たしていることを証明する必要があります",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-11-11"
@@ -627,7 +627,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-12-14"
@@ -660,7 +660,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-05-06"
@@ -691,7 +691,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-10-21",
@@ -728,7 +728,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "published_candidate": "2026-10-19",
@@ -761,7 +761,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "コーポレート・レスポンシビリティに関する記事と洞察 | J.P. Morgan",
@@ -819,7 +819,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "証券サービス",
@@ -851,7 +851,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "セキュリティとレジリエンスのイニシアティブ",
@@ -883,7 +883,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "市場と経済に関する洞察 | J.P. Morgan",
@@ -898,14 +898,14 @@
       "official_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/salim-ramji-bloomberg-masters-business.html",
       "link_title": "Salim Ramji Vanguard Chief Executive Officer Financial wellness & planning Salim Ramji on Bloomberg's Masters in Business",
       "title": "Salim Ramji on Bloomberg's Masters in Business",
-      "published": "2026-11-16",
+      "published": null,
       "categories": [],
       "excerpt": "In a recent episode of Bloomberg’s Masters in Business podcast, Vanguard CEO Salim Ramji reflected on the experiences that have shaped his views on financial security and explored some of the biggest questions facing investors and the industry. Vanguard is owned by its funds, which are owned by Vanguard's fund shareholders. Our retail direct investment advisory strategies, in turn, are built on core investments in the Vanguard funds. For more information about Vanguard funds, visit vanguard.com to obtain a prospectus or, if available, a summary prospectus. Investment objectives, risks, charges, expenses, and other important information are contained in the prospectus; read and consider it carefully before investing. Vanguard ETF Shares are not redeemable with the issuing Fund other than in very large aggregations worth millions of dollars. Instead, investors must buy and sell Vanguard ETF Shares in the secondary market and hold those shares in a brokerage account. In doing so, the investor may incur brokerage commissions and may pay more than net asset value when buying and receive less than net asset value when selling. All investing is subject to risk, including possible loss of principal. Be aware that fluctuations in the financial markets and other factors may cause declines in the value of your account. There is no guarantee that any particular asset allocation or mix of funds will meet your investment objectives or provide you with a given level of income.",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Unclear; review required",
       "error": null,
-      "date_status": "publisher_declared_unverified",
+      "date_status": "unknown",
       "primary_categories": [],
       "secondary_categories": [],
       "translation_errors": {
@@ -917,16 +917,15 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-17",
       "published_candidate": "2026-11-16",
-      "publication_date_status": "publisher_declared_unverified",
-      "is_verified_new": false,
-      "publication_date_evidence": "article_jsonld"
+      "publication_date_status": "unknown",
+      "is_verified_new": false
     },
     {
       "firm": "Vanguard",
       "official_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/better-vantage-season-three-episode-three.html",
       "link_title": "Mona Mahajan speaking into a microphone with a \"Better Vantage by Vanguard\" microphone flag. Portfolio considerations Is your portfolio ready for the next decade?",
       "title": "Is your portfolio ready for the next decade?",
-      "published": "2026-11-11",
+      "published": null,
       "categories": [
         "投資戦略・資金フロー"
       ],
@@ -935,7 +934,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Market-related candidate; review required",
       "error": null,
-      "date_status": "publisher_declared_unverified",
+      "date_status": "unknown",
       "primary_categories": [
         "投資戦略・資金フロー"
       ],
@@ -949,16 +948,15 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-17",
       "published_candidate": "2026-11-11",
-      "publication_date_status": "publisher_declared_unverified",
-      "is_verified_new": false,
-      "publication_date_evidence": "article_jsonld"
+      "publication_date_status": "unknown",
+      "is_verified_new": false
     },
     {
       "firm": "Vanguard",
       "official_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/beyond-ccc-high-yield-appears-resilient.html",
       "link_title": "Four closely grouped red spheres on a white background beside four spaced white spheres on a red background. Economics & markets Beyond CCCs, high-yield appears resilient",
       "title": "Beyond CCCs, high-yield appears resilient",
-      "published": "2026-11-10",
+      "published": null,
       "categories": [
         "債券・金利"
       ],
@@ -967,7 +965,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Market-related candidate; review required",
       "error": null,
-      "date_status": "publisher_declared_unverified",
+      "date_status": "unknown",
       "primary_categories": [
         "債券・金利"
       ],
@@ -981,23 +979,22 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-17",
       "published_candidate": "2026-11-10",
-      "publication_date_status": "publisher_declared_unverified",
-      "is_verified_new": false,
-      "publication_date_evidence": "article_jsonld"
+      "publication_date_status": "unknown",
+      "is_verified_new": false
     },
     {
       "firm": "Vanguard",
       "official_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/focus-long-term-market-results.html",
       "link_title": "Why to focus on long-term market results",
       "title": "Why to focus on long-term market results",
-      "published": "2026-11-27",
+      "published": null,
       "categories": [],
       "excerpt": "Sharp or sustained market drops like we’ve experienced in recent years can be hard to stomach. But investing in the stock market has been a prudent long-term strategy for many. Here are some tips for navigating downturns. Editor’s note: Originally published on April 13, 2023, this article was updated on March 20, 2025. There have been 13 bear markets in global equities since 1972, but history has shown that equities typically post strong results over the long term. Note: Although the downturns that began in August 1987 (related to Black Monday) and February 2020 (related to the start of the COVID-19 pandemic) don’t meet a widely accepted definition of a bear market because they lasted less than two months, we are counting them as bear markets and including them in our analysis because of their historic nature. Sources: Vanguard calculations as of December 31, 2024, using the MSCI World Index from January 1, 1972, through December 31, 1987, and the MSCI ACWI thereafter.",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Unclear; review required",
       "error": null,
-      "date_status": "publisher_declared_unverified",
+      "date_status": "unknown",
       "primary_categories": [],
       "secondary_categories": [],
       "translation_errors": {
@@ -1008,9 +1005,8 @@
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-17",
-      "publication_date_status": "publisher_declared_unverified",
+      "publication_date_status": "unknown",
       "is_verified_new": false,
-      "publication_date_evidence": "article_jsonld",
       "published_candidate": "2026-11-27"
     },
     {
@@ -1124,7 +1120,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "市場のボラティリティ：ボラティリティの高い市場における投資戦略 | Fidelity",
@@ -1808,14 +1804,14 @@
       "official_url": "https://www.schroders.com/zh-cn/cn/intermediary/insights/income-s-appeal-broadens-beyond-income-alone/",
       "link_title": "Income S Appeal Broadens Beyond Income Alone",
       "title": "施罗德投资：收益类资产配置价值不止现金流",
-      "published": "2026-07-09",
+      "published": null,
       "categories": [],
       "excerpt": "施罗德投资《2026 全球投资者洞察调查》显示，投资者配置收益类资产的原因呈现多元化特征。其中，“实现投资组合分散化”和“获取稳定现金流”并列成为最主要的配置动因；此外，“降低组合波动、控制回撤”也位列投资者关注重点。 调查报告指出，收益类资产的定位正在发生转变。它不再是独立的收益工具，而是灵活的组合构建模块，在投资者愈发重视稳定、可持续回报的当下，发挥着越来越重要的作用。 当被要求选出配置收益类资产的三大原因时，53% 的受访者将 “脱离纯成长资产、实现组合分散化” 列为首要诉求，同等比例的受访者看重 “稳定现金流以满足支出需求”。而“降低波动、控制回撤” 位列第三。 当前全球市场分化特征显著，投资者通过多元收益资产应对复杂环境，这一趋势不难理解。例如，部分发达市场的财政赤字、债务可持续性问题引发担忧，但新兴市场受相关影响较小。经历十余年低利率时代后，资本成本持续维持在较高水平，重新拉大了行业、企业资产负债表以及国家之间的收益差距。中东等地缘政治风险可能进一步放大上述趋势，并为能源价格与通胀带来新的额外压力。在此背景下，亚太投资者将 “对冲通胀、获取跑赢CPI的实际收益” 纳入配置收益资产的三大核心诉求之一。 这也解释了投资者为何拓宽收益类资产布局范围。大家不再单一依赖传统债券，而是在更广阔的投资机会中寻找收益来源，以满足投资组合中的多元化配置需求，并发挥不同的组合功能。",
       "excerpt_status": "Cleaned candidate excerpt; editorial verification required",
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "publisher_declared_unverified",
+      "date_status": "unknown",
       "primary_categories": [],
       "secondary_categories": [],
       "translation_errors": {
@@ -1827,15 +1823,14 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-18",
       "published_candidate": "2026-07-09",
-      "publication_date_status": "publisher_declared_unverified",
+      "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "施罗德投资：收益类资产配置价值不止现金流",
       "translation_provider": {
         "title_ja": "mymemory_public",
         "excerpt_ja": "mymemory_public"
       },
-      "excerpt_ja": "施罗德投资《2026 全球投资者洞察调查》显示，投资者配置收益类资产的原因呈现多元化特征。其中、「実現投資組合分散化」和「獲取穩定現金流」並列成為最主要的配置動因；此外、「降低組合波動、控制回撤」也位列投資者關注重點。調査報告は、インカム資産のポジショニングが変化しつつあると指摘しています。それはもはや独立した収益ツールではなく、柔軟なポートフォリオ構築の構成要素であり、投資家が安定した持続可能なリターンをますます重視する現在、ますます重要な役割を果たしています。インカム資産を配分する3つの理由を選択するよう求められた際、回答者の53%が「純粋な成長資産から離れ、ポートフォリオの分散化を実現する」ことを最優先の理由として挙げました。同等の割合の回答者が「支出ニーズを満たすための安定したキャッシュフロー」を重視しています。而“降低波动、控制回撤” 位列第三。現在、世界市場は顕著な分化の様相を呈しており、投資家が複合的な環境に多元的な収益資産で対応しているという傾向は理解しやすいものです。例えば、一部の先進国市場では財政赤字や債務の持続可能性の問題が懸念されていますが、新興市場はその影響をほとんど受けていません。10年以上にわたる低金利時代を経て、資本コストは引き続き高水準にあり、業界、企業のバランスシート、国間の収益格差が再び拡大しています。",
-      "publication_date_evidence": "article_jsonld"
+      "excerpt_ja": "施罗德投资《2026 全球投资者洞察调查》显示，投资者配置收益类资产的原因呈现多元化特征。其中、「実現投資組合分散化」和「獲取穩定現金流」並列成為最主要的配置動因；此外、「降低組合波動、控制回撤」也位列投資者關注重點。調査報告は、インカム資産のポジショニングが変化しつつあると指摘しています。それはもはや独立した収益ツールではなく、柔軟なポートフォリオ構築の構成要素であり、投資家が安定した持続可能なリターンをますます重視する現在、ますます重要な役割を果たしています。インカム資産を配分する3つの理由を選択するよう求められた際、回答者の53%が「純粋な成長資産から離れ、ポートフォリオの分散化を実現する」ことを最優先の理由として挙げました。同等の割合の回答者が「支出ニーズを満たすための安定したキャッシュフロー」を重視しています。而“降低波动、控制回撤” 位列第三。現在、世界市場は顕著な分化の様相を呈しており、投資家が複合的な環境に多元的な収益資産で対応しているという傾向は理解しやすいものです。例えば、一部の先進国市場では財政赤字や債務の持続可能性の問題が懸念されていますが、新興市場はその影響をほとんど受けていません。10年以上にわたる低金利時代を経て、資本コストは引き続き高水準にあり、業界、企業のバランスシート、国間の収益格差が再び拡大しています。"
     },
     {
       "firm": "PIMCO",
@@ -2159,7 +2154,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-08-19",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -2406,7 +2401,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-01-12",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2443,7 +2438,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-09-28",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2476,7 +2471,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-01-23",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2516,7 +2511,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-03-10",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2549,7 +2544,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-04-29",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -2586,7 +2581,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "インベスコ・グローバル・トータル・リターン・ボンド・ファンドのご紹介",
@@ -2618,7 +2613,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2025-04-25",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -2656,7 +2651,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "資産配分に関する洞察 | Invesco",
@@ -2688,7 +2683,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "ロシア・ウクライナ危機",
@@ -2720,7 +2715,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-10-12",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -2754,7 +2749,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "ファンドバナーページ1",
@@ -2786,7 +2781,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "基金バナー ページ 2",
@@ -2818,7 +2813,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "GTA株式市場相関利回り",
@@ -2850,7 +2845,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "GTA 管理分散",
@@ -2882,7 +2877,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
       "title_ja": "GTA ベンチャーキャピタル",
@@ -2897,7 +2892,7 @@
       "official_url": "https://www.schroders.com/id-id/id/investasi-reksadana/insights/schroders-indonesia-monthly-market-recap-commentary-september-2026/",
       "link_title": "Schroders Indonesia Monthly Market Recap Commentary September 2026",
       "title": "Schroders Indonesia Monthly Market Recap & Commentary - September 2026",
-      "published": "2026-10-12",
+      "published": null,
       "categories": [
         "債券・金利"
       ],
@@ -2906,7 +2901,7 @@
       "page_type": "article_candidate",
       "market_relevance": "Needs human review",
       "error": null,
-      "date_status": "publisher_declared_unverified",
+      "date_status": "unknown",
       "primary_categories": [],
       "secondary_categories": [
         "債券・金利"
@@ -2920,9 +2915,8 @@
       "first_seen_status": "recorded_by_gmi",
       "last_seen": "2026-11-18",
       "published_candidate": "2026-10-12",
-      "publication_date_status": "publisher_declared_unverified",
-      "is_verified_new": false,
-      "publication_date_evidence": "article_jsonld"
+      "publication_date_status": "unknown",
+      "is_verified_new": false
     },
     {
       "firm": "Schroders",
@@ -3241,7 +3235,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-18",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2024-12-01",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -3272,7 +3266,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3301,7 +3295,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3334,7 +3328,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3367,7 +3361,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3396,7 +3390,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3425,7 +3419,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3458,7 +3452,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-10-19",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -3488,7 +3482,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-10-12",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -3823,7 +3817,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2025-02-28",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -3862,7 +3856,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-06-25",
       "publication_date_status": "unknown",
       "is_verified_new": false,
@@ -3902,7 +3896,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -3968,7 +3962,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-11-09",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -3999,7 +3993,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-11-02",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -4034,7 +4028,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-10-26",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -4234,7 +4228,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-19",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-11-19",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -4345,7 +4339,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-20",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -4578,7 +4572,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -4969,7 +4963,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-11-27",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-11-26",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -5142,7 +5136,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-02",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-01",
       "publication_date_status": "publisher_declared_unverified",
       "is_verified_new": false,
@@ -5308,7 +5302,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-04",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-10-27",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5345,7 +5339,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-04",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-04-21",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5443,7 +5437,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-07",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-11-23",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -5621,7 +5615,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-09",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5906,7 +5900,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5942,7 +5936,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -5978,7 +5972,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -6007,7 +6001,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-17",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "publication_date_status": "unknown",
       "is_verified_new": false
     },
@@ -6076,7 +6070,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-18",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6106,7 +6100,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-17",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6136,7 +6130,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-15",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6170,7 +6164,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-21",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6200,7 +6194,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-21",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6234,7 +6228,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-23",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-21",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6270,7 +6264,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-24",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-22",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6304,7 +6298,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-24",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-16",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6334,7 +6328,7 @@
       "japanese_status": "machine_translation_of_partial_excerpt_not_summary",
       "first_seen": "2026-12-24",
       "first_seen_status": "recorded_by_gmi",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "published_candidate": "2026-12-22",
       "publication_date_status": "unknown",
       "is_verified_new": false
@@ -6343,26 +6337,25 @@
   "archive_enabled": true,
   "archive_count": 185,
   "archive_quality": {
-    "previous_unique": 182,
-    "new_unique": 3,
-    "current_unique": 72,
+    "previous_unique": 185,
+    "new_unique": 0,
+    "current_unique": 65,
     "duplicate_urls_previous": 0,
     "duplicate_urls_current": 0,
     "total_unique": 185,
     "published_dates_verified": 0,
     "translation_available": 161,
-    "published_dates_declared_unverified": 47
+    "published_dates_declared_unverified": 41
   },
   "archive_note": "first_seen is a GMI tracking date, never a publication date. Unverified dates remain published_candidate, never displayed as confirmed. Excerpts are partial and machine translations are not full-article summaries.",
   "date_verification": {
     "examined": 150,
     "verified": 0,
-    "publisher_declared_unverified": 47,
-    "unknown": 103,
+    "publisher_declared_unverified": 41,
+    "unknown": 109,
     "unverified_reasons": {
-      "no_publication_metadata": 90,
-      "fetch_HTTPError": 12,
-      "too_large": 1
+      "no_publication_metadata": 69,
+      "fetch_HTTPError": 40
     },
     "method": "Publisher page metadata: matching HTML meta + article JSON-LD = crosschecked; single source = publisher-declared, unverified; conflicting/missing = unknown"
   }
